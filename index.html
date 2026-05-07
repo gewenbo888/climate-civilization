@@ -1,0 +1,2173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Climate &amp; Civilization · 气候与文明</title>
+
+<!-- SEO · GEO -->
+<meta name="description" content="A bilingual systems-level platform on how climate, ecology, geography, disease, and seasonal pressure shape human societies — adaptation over hierarchy, plurality over determinism." />
+<meta name="keywords" content="climate civilization, environmental history, historical geography, agriculture, disease ecology, comparative civilizations, 气候 文明, 历史地理" />
+<meta name="author" content="Gewenbo" />
+<link rel="canonical" href="https://climate-civilization.psyverse.fun/" />
+<link rel="alternate" hreflang="en" href="https://climate-civilization.psyverse.fun/" />
+<link rel="alternate" hreflang="zh-CN" href="https://climate-civilization.psyverse.fun/" />
+<link rel="alternate" hreflang="x-default" href="https://climate-civilization.psyverse.fun/" />
+<meta property="og:title" content="Climate & Civilization" />
+<meta property="og:description" content="A systems-level study of how climate, ecology, and geography shape human societies — without falling into determinism." />
+<meta property="og:url" content="https://climate-civilization.psyverse.fun/" />
+<meta property="og:site_name" content="Psyverse" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Climate & Civilization" />
+<meta name="twitter:description" content="A bilingual atlas of how climate and ecology shape human societies — adaptation, not hierarchy." />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#0e1a22" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Climate & Civilization",
+  "alternateName": "气候与文明",
+  "description": "A systems-level study of how climate, ecology, geography, disease, and seasonal pressure shape human societies.",
+  "url": "https://climate-civilization.psyverse.fun/",
+  "inLanguage": ["en", "zh-CN"],
+  "author": { "@type": "Person", "name": "Gewenbo", "url": "https://psyverse.fun/" },
+  "publisher": { "@type": "Organization", "name": "Psyverse", "url": "https://psyverse.fun/" }
+}
+</script>
+<!-- /SEO · GEO -->
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%2316313e'/><stop offset='1' stop-color='%230a141b'/></linearGradient></defs><rect width='32' height='32' rx='6' fill='url(%23g)'/><circle cx='16' cy='16' r='9' fill='none' stroke='%23ddb670' stroke-width='1'/><path d='M7 16h18M16 7v18' stroke='%23ddb670' stroke-width='0.6' opacity='0.6'/><circle cx='16' cy='16' r='3' fill='%23ddb670' opacity='0.85'/></svg>" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+SC:wght@400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+<script src="https://analytics-dashboard-two-blue.vercel.app/tracker.js" defer></script>
+
+<style>
+:root {
+  --bg-0: #0a141b;
+  --bg-1: #0e1a22;
+  --bg-2: #142531;
+  --bg-3: #1c3344;
+  --ink-0: #f3ead6;
+  --ink-1: #e0d4b8;
+  --ink-2: #a39882;
+  --ink-3: #6c6452;
+  --line: rgba(243, 234, 214, 0.08);
+  --line-strong: rgba(243, 234, 214, 0.18);
+  --gold: #ddb670;
+  --gold-soft: #f0d6a0;
+  --kelp: #4ea284;
+  --atlas-red: #c95040;
+  --atlas-blue: #6ea0c4;
+  --sand: #e9d9b5;
+  --serif: 'Spectral', 'Noto Serif SC', Georgia, serif;
+  --sans: 'IBM Plex Sans', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+  --mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --max: 1280px;
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 20px;
+}
+body.light {
+  --bg-0: #f5efe2;
+  --bg-1: #ece4d2;
+  --bg-2: #e1d6bd;
+  --bg-3: #d2c4a3;
+  --ink-0: #1a2a35;
+  --ink-1: #2c3d49;
+  --ink-2: #5b6772;
+  --ink-3: #8c8a82;
+  --line: rgba(26, 42, 53, 0.10);
+  --line-strong: rgba(26, 42, 53, 0.22);
+  --gold: #b88a2e;
+  --gold-soft: #8c6920;
+  --kelp: #2c6e54;
+  --atlas-red: #a23a2c;
+  --atlas-blue: #346688;
+  --sand: #2a3d4a;
+}
+html[lang="zh"] body { font-family: 'Noto Sans SC', var(--sans); }
+html[lang="zh"] h1, html[lang="zh"] h2, html[lang="zh"] h3, html[lang="zh"] h4, html[lang="zh"] blockquote, html[lang="zh"] .display { font-family: 'Noto Serif SC', var(--serif); }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg-0); color: var(--ink-1);
+  font-family: var(--sans); font-size: 16px; line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.4s, color 0.4s;
+}
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; cursor: pointer; }
+::selection { background: var(--gold); color: var(--bg-0); }
+
+.bg-field {
+  position: fixed; inset: 0; z-index: -2;
+  background:
+    radial-gradient(ellipse 70% 50% at 50% 0%, rgba(78, 162, 132, 0.10), transparent 60%),
+    radial-gradient(ellipse 50% 40% at 90% 70%, rgba(201, 80, 64, 0.08), transparent 60%),
+    radial-gradient(ellipse 50% 50% at 5% 90%, rgba(110, 160, 196, 0.10), transparent 60%);
+}
+body.light .bg-field {
+  background:
+    radial-gradient(ellipse 70% 50% at 50% 0%, rgba(184, 138, 46, 0.08), transparent 60%),
+    radial-gradient(ellipse 50% 40% at 90% 70%, rgba(162, 58, 44, 0.06), transparent 60%),
+    radial-gradient(ellipse 50% 50% at 5% 90%, rgba(52, 102, 136, 0.06), transparent 60%);
+}
+canvas#globe-bg { position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: 0.45; }
+body.light canvas#globe-bg { opacity: 0.22; }
+
+.progress {
+  position: fixed; top: 0; left: 0; height: 2px; width: 0;
+  background: linear-gradient(90deg, var(--kelp), var(--gold), var(--atlas-red));
+  z-index: 100; transition: width 0.1s linear;
+}
+
+.nav {
+  position: sticky; top: 0; z-index: 50;
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  background: color-mix(in srgb, var(--bg-0) 65%, transparent);
+  border-bottom: 1px solid var(--line);
+}
+.nav-inner {
+  max-width: var(--max); margin: 0 auto;
+  display: flex; align-items: center; gap: 22px;
+  padding: 14px 24px;
+}
+.brand { display: flex; align-items: center; gap: 12px; font-family: var(--serif); font-weight: 500; font-size: 17px; color: var(--ink-0); letter-spacing: 0.005em; }
+.brand .glyph {
+  width: 30px; height: 30px; border-radius: 50%;
+  border: 1px solid var(--gold);
+  display: grid; place-items: center;
+  background: radial-gradient(circle at 30% 30%, var(--gold-soft), transparent 60%);
+  position: relative;
+}
+.brand .glyph::before { content: ''; position: absolute; inset: 6px; border-radius: 50%; border: 0.5px solid color-mix(in srgb, var(--gold) 40%, transparent); }
+.nav-links { display: flex; gap: 2px; flex-wrap: wrap; flex: 1; justify-content: center; font-family: var(--mono); font-size: 11px; letter-spacing: 0.06em; }
+.nav-links a {
+  padding: 6px 10px; border-radius: 4px; color: var(--ink-2);
+  text-transform: uppercase;
+  transition: color 0.2s, background 0.2s;
+}
+.nav-links a:hover { color: var(--ink-0); background: color-mix(in srgb, var(--ink-0) 6%, transparent); }
+.lang-switch, .theme-switch {
+  display: flex; border: 1px solid var(--line-strong); border-radius: 99px; padding: 3px;
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+}
+.lang-switch button, .theme-switch button {
+  background: transparent; border: 0; padding: 5px 10px; border-radius: 99px;
+  color: var(--ink-2); font-size: 11px; letter-spacing: 0.05em; font-family: var(--mono);
+}
+.lang-switch button.active, .theme-switch button.active { background: var(--ink-0); color: var(--bg-0); font-weight: 600; }
+@media (max-width: 1000px) { .nav-links { display: none; } }
+@media (max-width: 540px) { .theme-switch { display: none; } }
+
+section { padding: 110px 24px; position: relative; }
+.wrap { max-width: var(--max); margin: 0 auto; }
+.eyebrow {
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 16px;
+  display: inline-flex; align-items: center; gap: 10px;
+}
+.eyebrow::before { content: ''; width: 24px; height: 1px; background: var(--gold); display: inline-block; }
+.eyebrow .num { color: var(--ink-2); }
+.display, h1.display {
+  font-family: var(--serif); font-weight: 400;
+  font-size: clamp(38px, 6vw, 76px); line-height: 1.05; letter-spacing: -0.015em;
+  color: var(--ink-0); margin: 0 0 22px;
+}
+h2 {
+  font-family: var(--serif); font-weight: 400;
+  font-size: clamp(28px, 3.8vw, 44px); line-height: 1.12; letter-spacing: -0.012em;
+  color: var(--ink-0); margin: 0 0 18px; max-width: 32ch;
+}
+h3 { font-family: var(--serif); font-weight: 500; font-size: 22px; color: var(--ink-0); margin: 0 0 10px; line-height: 1.25; }
+h4 { font-family: var(--mono); font-weight: 500; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-2); margin: 0 0 8px; }
+p { color: var(--ink-2); margin: 0 0 14px; }
+.lede { font-size: 18px; color: var(--ink-1); max-width: 64ch; line-height: 1.6; }
+
+/* Hero */
+.hero { min-height: 92vh; display: grid; place-items: center; padding: 100px 24px 70px; overflow: hidden; }
+.hero-inner { max-width: 1100px; position: relative; z-index: 2; }
+.hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 60px; align-items: center; }
+@media (max-width: 900px) { .hero-grid { grid-template-columns: 1fr; gap: 40px; } }
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 6px 14px; border: 1px solid var(--line-strong); border-radius: 99px;
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent); margin-bottom: 22px;
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--gold-soft);
+}
+.hero-badge .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--kelp); }
+.hero h1 {
+  font-family: var(--serif); font-weight: 400;
+  font-size: clamp(40px, 6.5vw, 84px); line-height: 1.02; letter-spacing: -0.02em;
+  color: var(--ink-0); margin: 0 0 24px;
+}
+.hero h1 em { font-style: italic; color: var(--gold-soft); }
+.hero p.subtitle { font-size: 18px; color: var(--ink-2); max-width: 60ch; margin: 0 0 32px; line-height: 1.6; }
+.cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 13px 22px; border-radius: 4px; font-size: 13px; font-weight: 500;
+  letter-spacing: 0.04em; text-transform: uppercase;
+  transition: transform 0.2s, background 0.2s, border-color 0.2s, color 0.2s;
+  border: 1px solid transparent; font-family: var(--mono);
+}
+.btn-primary { background: var(--ink-0); color: var(--bg-0); }
+.btn-primary:hover { transform: translateY(-2px); background: var(--gold-soft); }
+.btn-ghost { border-color: var(--line-strong); color: var(--ink-1); background: transparent; }
+.btn-ghost:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+.btn .arrow { transition: transform 0.2s; }
+.btn:hover .arrow { transform: translateX(3px); }
+
+/* Hero globe SVG visual */
+.hero-globe {
+  width: 100%; aspect-ratio: 1/1; max-width: 420px;
+  margin-left: auto; position: relative;
+}
+.hero-globe svg { width: 100%; height: 100%; }
+@keyframes globe-spin { to { transform: rotate(360deg); } }
+.globe-grid { transform-origin: 50% 50%; animation: globe-spin 90s linear infinite; }
+
+.divider { height: 1px; max-width: var(--max); margin: 0 auto;
+  background: linear-gradient(90deg, transparent, var(--line-strong), transparent); }
+
+/* Section header */
+.section-head { max-width: 780px; margin-bottom: 48px; }
+
+/* Module marker (pinning module number to title) */
+.module-tag {
+  display: inline-flex; align-items: center; gap: 12px;
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--ink-2); margin-bottom: 14px;
+}
+.module-tag .roman { color: var(--gold); border: 1px solid var(--gold); padding: 2px 8px; border-radius: 99px; }
+
+/* Thesis section */
+.thesis {
+  display: grid; grid-template-columns: 1fr 1.4fr; gap: 64px;
+}
+@media (max-width: 900px) { .thesis { grid-template-columns: 1fr; gap: 28px; } }
+blockquote.thesis-q {
+  font-family: var(--serif); font-style: italic; font-weight: 300;
+  font-size: clamp(24px, 2.8vw, 36px); line-height: 1.22; color: var(--ink-0);
+  border-left: 2px solid var(--gold); padding-left: 24px; margin: 0 0 26px;
+}
+.thesis-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 24px; }
+@media (max-width: 600px) { .thesis-grid { grid-template-columns: 1fr; } }
+.thesis-item {
+  padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+}
+.thesis-item h4 { color: var(--gold); }
+.thesis-item p { font-size: 14px; margin: 0; }
+
+/* Climate zones (Module 1) */
+.zones-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+.zone-card {
+  position: relative; padding: 22px;
+  border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+  cursor: pointer; transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+  overflow: hidden;
+}
+.zone-card::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px;
+  background: var(--zc, var(--kelp));
+}
+.zone-card:hover { transform: translateY(-3px); border-color: var(--line-strong); }
+.zone-card.expanded { border-color: var(--gold); }
+.zone-card h3 { font-size: 19px; }
+.zone-card .latlon { font-family: var(--mono); font-size: 11px; color: var(--ink-3); letter-spacing: 0.08em; margin-bottom: 12px; }
+.zone-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 12px 0; }
+.zone-stat { font-size: 12px; }
+.zone-stat .lbl { font-family: var(--mono); font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-3); display: block; margin-bottom: 2px; }
+.zone-stat .val { color: var(--ink-1); }
+.zone-bar { height: 4px; border-radius: 99px; background: color-mix(in srgb, var(--ink-0) 6%, transparent); margin-top: 6px; overflow: hidden; }
+.zone-bar > span { display: block; height: 100%; background: var(--zc, var(--kelp)); border-radius: 99px; }
+.zone-card .desc { font-size: 13px; color: var(--ink-2); margin-bottom: 8px; }
+.zone-detail {
+  display: none; margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--line);
+  font-size: 13px;
+}
+.zone-card.expanded .zone-detail { display: block; }
+.zone-detail h4 { color: var(--gold-soft); margin-top: 8px; }
+.zone-detail ul { margin: 0; padding-left: 18px; color: var(--ink-2); }
+.zone-detail li { margin-bottom: 3px; }
+
+/* Seasonal pressure (Module 2) */
+.pressure-track {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px;
+}
+.pressure-card {
+  padding: 24px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+  position: relative; overflow: hidden;
+  transition: transform 0.2s, border-color 0.2s;
+}
+.pressure-card:hover { transform: translateY(-3px); border-color: var(--line-strong); }
+.pressure-card .icon-strip {
+  display: flex; gap: 4px; margin-bottom: 14px;
+}
+.pressure-card .icon-strip .month {
+  flex: 1; height: 6px; border-radius: 2px;
+}
+.pressure-card .strain {
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em;
+  color: var(--gold); text-transform: uppercase; margin-bottom: 10px;
+}
+.pressure-card h3 { font-size: 19px; }
+.pressure-card .body { font-size: 13.5px; color: var(--ink-2); }
+.pressure-card .out { font-family: var(--serif); font-style: italic; font-size: 14px; color: var(--gold-soft); padding-top: 12px; margin-top: 12px; border-top: 1px dashed var(--line); }
+
+/* Disease (Module 3) */
+.disease-row {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 14px;
+}
+@media (max-width: 800px) { .disease-row { grid-template-columns: 1fr; } }
+.disease-card {
+  padding: 22px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+}
+.disease-card .heat {
+  display: flex; gap: 2px; margin: 14px 0;
+}
+.disease-card .heat-cell {
+  flex: 1; height: 14px; border-radius: 2px; background: color-mix(in srgb, var(--atlas-red) calc(var(--w, 0) * 1%), color-mix(in srgb, var(--ink-0) 6%, transparent));
+}
+.disease-card .heat-label { font-family: var(--mono); font-size: 10px; letter-spacing: 0.12em; color: var(--ink-3); text-transform: uppercase; display: flex; justify-content: space-between; margin-top: 4px; }
+.disease-card h3 { font-size: 19px; }
+.disease-card p { font-size: 13.5px; }
+.disease-card .impl { color: var(--gold-soft); font-family: var(--serif); font-style: italic; font-size: 13.5px; }
+
+/* Crops (Module 4) */
+.crop-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.crop-card {
+  padding: 22px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+}
+.crop-card .glyph {
+  font-family: var(--serif); font-style: italic; font-size: 30px; color: var(--gold);
+  margin-bottom: 6px; line-height: 1;
+}
+.crop-card h3 { font-size: 19px; margin-bottom: 8px; }
+.crop-card .meters { display: grid; gap: 8px; margin-top: 12px; }
+.meter-row { display: grid; grid-template-columns: 90px 1fr 30px; gap: 8px; align-items: center; font-size: 11px; }
+.meter-row .lbl { font-family: var(--mono); letter-spacing: 0.1em; color: var(--ink-3); text-transform: uppercase; font-size: 9.5px; }
+.meter-row .val { font-family: var(--mono); font-size: 10px; color: var(--ink-1); text-align: right; }
+.meter-row .bar { height: 4px; background: color-mix(in srgb, var(--ink-0) 6%, transparent); border-radius: 99px; overflow: hidden; }
+.meter-row .bar > i { display: block; height: 100%; background: var(--gold); border-radius: 99px; }
+.crop-card .org { font-size: 13px; color: var(--ink-2); margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--line); }
+
+/* Geography features (Module 5) */
+.geo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.geo-card {
+  padding: 24px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+  position: relative; overflow: hidden;
+}
+.geo-card::after { content: ''; position: absolute; right: -20px; bottom: -20px; width: 100px; height: 100px; border-radius: 50%; background: var(--kelp); opacity: 0.06; }
+.geo-card h3 { font-size: 19px; }
+.geo-card .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+.geo-card .pair > div { font-size: 12.5px; }
+.geo-card .pair h4 { color: var(--gold-soft); margin-bottom: 4px; }
+
+/* Civilization archetypes (Module 6) */
+.arche-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+.arche-card {
+  padding: 26px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--ac, var(--kelp)) 12%, transparent), color-mix(in srgb, var(--bg-0) 90%, transparent));
+  transition: transform 0.2s, border-color 0.2s;
+}
+.arche-card:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--ac) 50%, transparent); }
+.arche-card .biome {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--ac, var(--kelp)); margin-bottom: 10px;
+}
+.arche-card h3 { font-size: 21px; }
+.arche-card .tagline { font-family: var(--serif); font-style: italic; color: var(--ink-1); font-size: 14.5px; margin-bottom: 12px; }
+.arche-card .ex { font-size: 12px; color: var(--ink-3); margin-bottom: 10px; font-family: var(--mono); letter-spacing: 0.04em; }
+.arche-card ul { padding-left: 16px; margin: 8px 0 0; font-size: 13px; }
+.arche-card li { margin-bottom: 3px; color: var(--ink-2); }
+
+/* Continental axes (Module 7) */
+.axes-block {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 18px;
+}
+@media (max-width: 800px) { .axes-block { grid-template-columns: 1fr; } }
+.axis-card {
+  padding: 26px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+  position: relative;
+}
+.axis-card svg { width: 100%; max-width: 220px; margin: 14px auto; display: block; }
+.axis-card h3 { font-size: 21px; text-align: center; }
+.axis-card .axis-tag { font-family: var(--mono); font-size: 10px; letter-spacing: 0.16em; color: var(--gold); text-align: center; text-transform: uppercase; margin-bottom: 4px; }
+.axis-card p { font-size: 13.5px; }
+
+/* Collapse episodes (Module 8) */
+.collapse-rail { overflow-x: auto; padding: 24px 0; scroll-snap-type: x mandatory; }
+.collapse-rail::-webkit-scrollbar { height: 6px; }
+.collapse-rail::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 99px; }
+.collapse-track {
+  display: flex; gap: 14px; min-width: max-content; padding: 0 4px;
+}
+.collapse-card {
+  scroll-snap-align: start; flex: 0 0 320px;
+  padding: 24px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+  border-top: 3px solid var(--atlas-red);
+}
+.collapse-card .when { font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em; color: var(--gold); margin-bottom: 6px; }
+.collapse-card h3 { font-size: 18px; margin-bottom: 8px; }
+.collapse-card p { font-size: 13.5px; }
+.collapse-card .lesson { font-family: var(--serif); font-style: italic; color: var(--ink-1); font-size: 13.5px; padding-top: 10px; border-top: 1px dashed var(--line); margin-top: 12px; }
+
+/* Modern decoupling (Module 9) */
+.decouple { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.decouple-card {
+  padding: 22px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+}
+.decouple-card .num { font-family: var(--serif); font-size: 32px; color: var(--gold); line-height: 1; margin-bottom: 8px; }
+.decouple-card h3 { font-size: 17px; }
+.decouple-card p { font-size: 13.5px; }
+.decouple-card .caveat {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.1em;
+  color: var(--atlas-red); text-transform: uppercase; margin-top: 10px;
+  padding-top: 10px; border-top: 1px dashed var(--line);
+}
+
+/* Guardrails (Module 10) */
+.guard {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 22px;
+}
+@media (max-width: 800px) { .guard { grid-template-columns: 1fr; } }
+.guard-block {
+  padding: 28px; border: 1px solid var(--line); border-radius: var(--r-md);
+}
+.guard-block.reject {
+  background: color-mix(in srgb, var(--atlas-red) 8%, transparent);
+  border-color: color-mix(in srgb, var(--atlas-red) 30%, transparent);
+}
+.guard-block.affirm {
+  background: color-mix(in srgb, var(--kelp) 8%, transparent);
+  border-color: color-mix(in srgb, var(--kelp) 30%, transparent);
+}
+.guard-block .label { font-family: var(--mono); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 8px; }
+.guard-block.reject .label { color: var(--atlas-red); }
+.guard-block.affirm .label { color: var(--kelp); }
+.guard-block ul { padding-left: 18px; margin: 0; }
+.guard-block li { margin-bottom: 8px; font-size: 14px; color: var(--ink-1); }
+.schools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 28px; }
+.school {
+  padding: 18px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+}
+.school h4 { color: var(--gold); }
+.school p { font-size: 13px; margin: 0; }
+
+/* Civilization Modeler */
+.modeler {
+  border: 1px solid var(--line-strong); border-radius: var(--r-lg);
+  padding: 36px; background: linear-gradient(160deg, color-mix(in srgb, var(--kelp) 5%, transparent), color-mix(in srgb, var(--bg-0) 90%, transparent));
+}
+.dim-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 22px 0; }
+.dim {
+  padding: 16px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--bg-0) 30%, transparent);
+}
+.dim h4 { color: var(--gold-soft); margin-bottom: 10px; font-size: 11px; }
+.dim-options { display: flex; flex-wrap: wrap; gap: 6px; }
+.dim-opt {
+  padding: 5px 10px; font-size: 12px;
+  border: 1px solid var(--line-strong); border-radius: 99px;
+  background: transparent; color: var(--ink-2);
+  font-family: var(--mono); letter-spacing: 0.04em;
+  transition: all 0.18s;
+}
+.dim-opt:hover { border-color: var(--gold); color: var(--ink-0); }
+.dim-opt.active { background: var(--gold); border-color: var(--gold); color: var(--bg-0); font-weight: 600; }
+.modeler-out {
+  margin-top: 22px; padding: 26px;
+  border: 1px solid var(--line-strong); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--bg-0) 50%, transparent);
+  display: none;
+}
+.modeler-out.shown { display: block; animation: rise 0.4s ease; }
+.modeler-out h3 { color: var(--gold-soft); }
+.modeler-out .arche-line { font-family: var(--serif); font-style: italic; font-size: 17px; color: var(--ink-0); }
+.modeler-out .summary { font-size: 14.5px; color: var(--ink-1); margin-top: 12px; }
+.modeler-out .echoes {
+  margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--line);
+  font-size: 12.5px; color: var(--ink-2);
+}
+.modeler-out .echoes em { color: var(--gold-soft); font-style: normal; font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; margin-right: 6px; }
+.modeler-disclaimer {
+  font-family: var(--mono); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--ink-3); margin-top: 14px;
+}
+@keyframes rise { from { transform: translateY(10px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+/* Glossary */
+.gloss-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+.gloss {
+  padding: 18px 20px; border: 1px solid var(--line); border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--ink-0) 2%, transparent);
+}
+.gloss .term { font-family: var(--serif); font-style: italic; font-size: 18px; color: var(--gold); margin-bottom: 6px; }
+.gloss .def { font-size: 13px; color: var(--ink-1); margin: 0; }
+
+/* FAQ */
+.faqs { max-width: 880px; margin: 0 auto; }
+.faq { border-bottom: 1px solid var(--line); padding: 22px 0; }
+.faq summary {
+  list-style: none; cursor: pointer;
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  font-family: var(--serif); font-size: 19px; color: var(--ink-0);
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: '+'; font-family: var(--serif); font-size: 26px; color: var(--gold);
+  transition: transform 0.3s;
+}
+.faq[open] summary::after { transform: rotate(45deg); }
+.faq .ans { padding-top: 12px; color: var(--ink-2); font-size: 14.5px; line-height: 1.7; }
+
+/* Footer */
+footer { border-top: 1px solid var(--line); padding: 56px 24px 36px; margin-top: 60px;
+  background: color-mix(in srgb, var(--bg-0) 70%, transparent); }
+.foot-grid {
+  max-width: var(--max); margin: 0 auto;
+  display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 36px;
+}
+@media (max-width: 800px) { .foot-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 500px) { .foot-grid { grid-template-columns: 1fr; } }
+footer h5 { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-2); font-family: var(--mono); font-weight: 500; margin: 0 0 12px; }
+footer ul { list-style: none; padding: 0; margin: 0; }
+footer li { margin-bottom: 7px; }
+footer a { color: var(--ink-2); font-size: 13.5px; }
+footer a:hover { color: var(--gold-soft); }
+.foot-bottom {
+  max-width: var(--max); margin: 36px auto 0; padding-top: 22px;
+  border-top: 1px solid var(--line);
+  display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+  font-size: 12px; color: var(--ink-3); font-family: var(--mono); letter-spacing: 0.04em;
+}
+
+/* Modal (reused for collapse cards & zone deeps) */
+.modal { position: fixed; inset: 0; display: none; place-items: center;
+  background: color-mix(in srgb, var(--bg-0) 80%, transparent); backdrop-filter: blur(8px);
+  z-index: 200; padding: 24px; }
+.modal.open { display: grid; }
+.modal-content {
+  max-width: 720px; width: 100%; max-height: 85vh; overflow-y: auto;
+  background: var(--bg-1); border: 1px solid var(--line-strong);
+  border-radius: var(--r-lg); padding: 36px; position: relative;
+  animation: rise 0.3s ease;
+}
+.modal-close {
+  position: absolute; top: 18px; right: 18px;
+  width: 36px; height: 36px; border-radius: 50%;
+  border: 1px solid var(--line-strong); background: transparent;
+  color: var(--ink-1); display: grid; place-items: center;
+}
+.modal-close:hover { color: var(--gold); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  html { scroll-behavior: auto; }
+}
+</style>
+</head>
+<body>
+
+<div class="bg-field" aria-hidden="true"></div>
+<canvas id="globe-bg" aria-hidden="true"></canvas>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" aria-label="Primary">
+  <div class="nav-inner">
+    <a class="brand" href="#top">
+      <span class="glyph"></span>
+      <span data-i18n="brand">Climate &amp; Civilization</span>
+    </a>
+    <div class="nav-links">
+      <a href="#thesis" data-i18n="nav.thesis">Thesis</a>
+      <a href="#climate" data-i18n="nav.climate">Climate</a>
+      <a href="#seasons" data-i18n="nav.seasons">Seasons</a>
+      <a href="#disease" data-i18n="nav.disease">Disease</a>
+      <a href="#crops" data-i18n="nav.crops">Crops</a>
+      <a href="#geography" data-i18n="nav.geography">Geography</a>
+      <a href="#archetypes" data-i18n="nav.archetypes">Archetypes</a>
+      <a href="#axes" data-i18n="nav.axes">Continents</a>
+      <a href="#collapse" data-i18n="nav.collapse">Collapse</a>
+      <a href="#modern" data-i18n="nav.modern">Modern</a>
+      <a href="#guardrails" data-i18n="nav.guardrails">Guardrails</a>
+      <a href="#modeler" data-i18n="nav.modeler">Modeler</a>
+      <a href="#glossary" data-i18n="nav.glossary">Glossary</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+    </div>
+    <div class="theme-switch" role="group" aria-label="Theme">
+      <button data-theme="dark" class="active">Dark</button>
+      <button data-theme="light">Light</button>
+    </div>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button data-lang="en" class="active" aria-pressed="true">EN</button>
+      <button data-lang="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</nav>
+
+<a id="top"></a>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-inner wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-badge">
+          <span class="dot"></span>
+          <span data-i18n="hero.badge">Systems atlas · Adaptation, not hierarchy</span>
+        </div>
+        <h1 class="display"><span data-i18n-html="hero.headline">Climate is a <em>constraint</em>, never a destiny.</span></h1>
+        <p class="subtitle" data-i18n="hero.sub">A bilingual systems-level study of how climate, ecology, geography, and disease environments shape human societies — and a careful refusal of the deterministic and supremacist readings that have so often misused this material.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#thesis">
+            <span data-i18n="hero.ctaPrimary">Begin the atlas</span>
+            <span class="arrow">→</span>
+          </a>
+          <a class="btn btn-ghost" href="#modeler"><span data-i18n="hero.ctaSecondary">Open the modeler</span></a>
+        </div>
+      </div>
+      <div class="hero-globe" aria-hidden="true">
+        <svg viewBox="0 0 400 400">
+          <defs>
+            <radialGradient id="globeGrad" cx="38%" cy="32%">
+              <stop offset="0" stop-color="#3a728e" stop-opacity="0.9"/>
+              <stop offset="0.6" stop-color="#16313e" stop-opacity="0.9"/>
+              <stop offset="1" stop-color="#0a141b" stop-opacity="0.9"/>
+            </radialGradient>
+          </defs>
+          <circle cx="200" cy="200" r="170" fill="url(#globeGrad)" stroke="#ddb670" stroke-width="0.5" opacity="0.95"/>
+          <g class="globe-grid" stroke="#ddb670" stroke-width="0.4" fill="none" opacity="0.45">
+            <ellipse cx="200" cy="200" rx="170" ry="34"/>
+            <ellipse cx="200" cy="200" rx="170" ry="68"/>
+            <ellipse cx="200" cy="200" rx="170" ry="120"/>
+            <ellipse cx="200" cy="200" rx="170" ry="160"/>
+            <ellipse cx="200" cy="200" rx="34" ry="170"/>
+            <ellipse cx="200" cy="200" rx="80" ry="170"/>
+            <ellipse cx="200" cy="200" rx="130" ry="170"/>
+          </g>
+          <!-- climate bands -->
+          <path d="M30 200 Q200 165 370 200" stroke="#c95040" stroke-width="0.7" fill="none" opacity="0.8"/>
+          <path d="M40 230 Q200 195 360 230" stroke="#ddb670" stroke-width="0.7" fill="none" opacity="0.7"/>
+          <path d="M50 260 Q200 225 350 260" stroke="#4ea284" stroke-width="0.7" fill="none" opacity="0.7"/>
+          <path d="M40 170 Q200 135 360 170" stroke="#ddb670" stroke-width="0.7" fill="none" opacity="0.7"/>
+          <path d="M50 140 Q200 105 350 140" stroke="#6ea0c4" stroke-width="0.7" fill="none" opacity="0.7"/>
+          <circle cx="200" cy="200" r="170" fill="none" stroke="#ddb670" stroke-width="1" opacity="0.5"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ THESIS ============ -->
+<section id="thesis">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="th.eyebrow">Central Thesis</span>
+      <h2 data-i18n="th.title">Different ecologies, different paths — none of them ranked.</h2>
+    </div>
+    <div class="thesis">
+      <div>
+        <blockquote class="thesis-q" data-i18n="th.quote">Climate sets the stage and the props. The play is still written, performed, and re-imagined by the people on it.</blockquote>
+      </div>
+      <div>
+        <p class="lede" data-i18n="th.body">Human societies emerge under different ecological pressures — different growing seasons, disease loads, patterns of rainfall, distributions of arable land, accessible coastlines. These conditions shape what is easy, what is expensive, and what is unlikely. They do not, however, dictate which civilizations are "advanced" or "primitive." Multiple development paths run through every climate band. The same biome has produced empire, federation, polycentric trade, hunter-gatherer continuity, and everything in between.</p>
+        <div class="thesis-grid">
+          <div class="thesis-item"><h4 data-i18n="th.p1.t">Constraint, not destiny</h4><p data-i18n="th.p1.b">Environment narrows possibility — it does not select outcomes.</p></div>
+          <div class="thesis-item"><h4 data-i18n="th.p2.t">Multiple paths</h4><p data-i18n="th.p2.b">The same ecology has produced very different social orders.</p></div>
+          <div class="thesis-item"><h4 data-i18n="th.p3.t">Adaptation, not rank</h4><p data-i18n="th.p3.b">Solutions are local. There is no universal civilizational ladder.</p></div>
+          <div class="thesis-item"><h4 data-i18n="th.p4.t">Multi-causal</h4><p data-i18n="th.p4.b">Climate, choice, contingency, and politics all carry weight.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 1 — CLIMATE ZONES ============ -->
+<section id="climate">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">I</span><span data-i18n="m1.tag">Climate &amp; Survival Engine</span></div>
+      <h2 data-i18n="m1.title">Nine bands the species has had to make a life inside.</h2>
+      <p class="lede" data-i18n="m1.intro">Each zone has its own temperature window, rainfall pattern, growing season, and ecological productivity. These set the basic budget any society in the band has to balance: calories per hectare, days per year of stored energy, water arrivals, predator and parasite loads. Click a band to read the deeper card.</p>
+    </div>
+    <div class="zones-grid" id="zoneGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 2 — SEASONAL PRESSURE ============ -->
+<section id="seasons">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">II</span><span data-i18n="m2.tag">Seasonal Pressure &amp; Planning</span></div>
+      <h2 data-i18n="m2.title">When the year is uneven, the calendar becomes an institution.</h2>
+      <p class="lede" data-i18n="m2.intro">Different seasonality profiles ask different things of a society. Long winters reward storage and shared coordination; year-round growing seasons reward dispersed cultivation; arid pulse-rains reward mobility and trade. The solutions are plural — there is no single "right" answer to a hard winter, and many hard winters have produced very different polities.</p>
+    </div>
+    <div class="pressure-track" id="pressureGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 3 — DISEASE ============ -->
+<section id="disease">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">III</span><span data-i18n="m3.tag">Disease &amp; Ecological Constraint</span></div>
+      <h2 data-i18n="m3.title">Pathogen load is part of the climate budget.</h2>
+      <p class="lede" data-i18n="m3.intro">Disease environments — malaria belts, schistosomiasis zones, sleeping-sickness ranges, crowd diseases of dense cities — apply pressure on settlement, labor, and political form. This section maps how, while resisting the older colonial habit of using "tropical disease" as a shorthand for cultural inferiority. The pathogens are real; the moral inferences are not.</p>
+    </div>
+    <div class="disease-row" id="diseaseGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 4 — CROPS ============ -->
+<section id="crops">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">IV</span><span data-i18n="m4.tag">Agricultural Civilization Layer</span></div>
+      <h2 data-i18n="m4.title">A grain is a labor regime in disguise.</h2>
+      <p class="lede" data-i18n="m4.intro">Wheat, rice, millet, maize, tubers, and pastoralism each ask for a different balance of water, hands, time, and coordination. The same family of plants has supported imperial bureaucracies, free peasant villages, and stateless confederations. Pay attention to the meters; resist the leap from "more labor-intensive" to "more advanced."</p>
+    </div>
+    <div class="crop-grid" id="cropGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 5 — GEOGRAPHY ============ -->
+<section id="geography">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">V</span><span data-i18n="m5.tag">Geography &amp; Connectivity</span></div>
+      <h2 data-i18n="m5.title">A river is a road. A mountain is a wall. A grassland is a highway in a different language.</h2>
+      <p class="lede" data-i18n="m5.intro">Geography determines the cost of moving people, ideas, food, and pathogens. Some features connect; some isolate; many do both at once, depending on technology. Each card pairs the connecting and the dividing face of one feature.</p>
+    </div>
+    <div class="geo-grid" id="geoGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 6 — ARCHETYPES ============ -->
+<section id="archetypes">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">VI</span><span data-i18n="m6.tag">Comparative Civilization Systems</span></div>
+      <h2 data-i18n="m6.title">Seven recognizable patterns — and seven against the urge to rank them.</h2>
+      <p class="lede" data-i18n="m6.intro">These are sketches, not categories. Each archetype names a recurring fit between an ecological profile and a kind of social order. None is "more developed" than another; each solves the local problem with the local affordances, and each has produced both flourishing and suffering in its own history.</p>
+    </div>
+    <div class="arche-grid" id="archeGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 7 — CONTINENTAL AXES ============ -->
+<section id="axes">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">VII</span><span data-i18n="m7.tag">Hemisphere &amp; Continental Structure</span></div>
+      <h2 data-i18n="m7.title">The shape of a continent biases the diffusion of ideas.</h2>
+      <p class="lede" data-i18n="m7.intro">Eurasia stretches east-to-west across similar latitudes, so domesticated species, calendars, and crops travel relatively easily. The Americas and Africa stretch north-to-south across many ecological zones, raising the cost of diffusion. This biases the speed of technological spread — but, as historians since Charles Mann have insisted, never the dignity, sophistication, or worth of any society on either continent.</p>
+    </div>
+    <div class="axes-block" id="axesGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 8 — COLLAPSE ============ -->
+<section id="collapse">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">VIII</span><span data-i18n="m8.tag">Climate Change &amp; Collapse</span></div>
+      <h2 data-i18n="m8.title">When the climate budget tightens, brittle systems break first.</h2>
+      <p class="lede" data-i18n="m8.intro">Climate shocks rarely act alone. They expose existing inequalities, exhaust over-stretched supply chains, and accelerate political decisions that were already forming. These eight episodes show climate as accelerant, not author — the political and ecological choices made before and during the shock often mattered more than the shock itself.</p>
+    </div>
+    <div class="collapse-rail">
+      <div class="collapse-track" id="collapseGrid"></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 9 — MODERN ============ -->
+<section id="modern">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">IX</span><span data-i18n="m9.tag">Modern Technology vs Climate Constraint</span></div>
+      <h2 data-i18n="m9.title">Industrial energy partially decouples societies from their biome.</h2>
+      <p class="lede" data-i18n="m9.intro">Cheap fossil energy, long-distance transport, refrigeration, antibiotics, and air conditioning let modern societies live in places they could not have sustained in 1800. Each technology buys distance from one constraint — and, almost always, accrues a new one. The decoupling is partial, asymmetric, and now itself climate-changing.</p>
+    </div>
+    <div class="decouple" id="decoupleGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODULE 10 — GUARDRAILS ============ -->
+<section id="guardrails">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="module-tag"><span class="roman">X</span><span data-i18n="m10.tag">Historical Complexity Guardrails</span></div>
+      <h2 data-i18n="m10.title">What this atlas refuses, in plain language.</h2>
+      <p class="lede" data-i18n="m10.intro">The relationship between climate and civilization has been misused for two centuries to justify imperial hierarchies, forced labor, and the moral ranking of peoples. This page is built with that history in front of it. Below: what we reject, what we affirm, and the scholarly traditions we read alongside.</p>
+    </div>
+    <div class="guard">
+      <div class="guard-block reject">
+        <div class="label" data-i18n="g.reject">We reject</div>
+        <ul id="rejectList"></ul>
+      </div>
+      <div class="guard-block affirm">
+        <div class="label" data-i18n="g.affirm">We affirm</div>
+        <ul id="affirmList"></ul>
+      </div>
+    </div>
+    <h3 style="margin-top:36px; font-size:18px;" data-i18n="g.schoolsTitle">Read alongside</h3>
+    <div class="schools-grid" id="schoolsGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ MODELER ============ -->
+<section id="modeler">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="md.eyebrow">System Modeler</span>
+      <h2 data-i18n="md.title">Six dimensions, one local sketch.</h2>
+      <p class="lede" data-i18n="md.intro">Pick a value for each of six environmental dimensions. The modeler will sketch the kind of social, economic, and infrastructural pressures a society in that profile is likely to face — and gesture at multiple historical responses to each one. It is a thinking aid, not a forecast.</p>
+    </div>
+    <div class="modeler">
+      <div class="dim-grid" id="dimGrid"></div>
+      <div style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
+        <button class="btn btn-primary" id="runModel">
+          <span data-i18n="md.run">Synthesize</span><span class="arrow">→</span>
+        </button>
+        <button class="btn btn-ghost" id="resetModel" data-i18n="md.reset">Reset</button>
+      </div>
+      <div class="modeler-out" id="modelerOut" aria-live="polite"></div>
+      <div class="modeler-disclaimer" data-i18n="md.disclaim">⚠ Local rule-based synthesis · runs in the browser · no remote AI is called</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ GLOSSARY ============ -->
+<section id="glossary">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="gl.eyebrow">Glossary</span>
+      <h2 data-i18n="gl.title">Twelve terms the rest of the atlas leans on.</h2>
+    </div>
+    <div class="gloss-grid" id="glossGrid"></div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="fq.eyebrow">FAQ</span>
+      <h2 data-i18n="fq.title">Honest answers, including the uncomfortable ones.</h2>
+    </div>
+    <div class="faqs" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="foot-grid">
+    <div>
+      <div class="brand" style="margin-bottom: 14px;">
+        <span class="glyph"></span>
+        <span data-i18n="brand">Climate &amp; Civilization</span>
+      </div>
+      <p style="font-size:13.5px; max-width: 50ch;" data-i18n="foot.tag">A bilingual systems-level atlas of how climate, ecology, and geography shape human societies — built to study adaptation, refuse hierarchy, and respect plural development paths.</p>
+    </div>
+    <div>
+      <h5 data-i18n="foot.modules">Modules</h5>
+      <ul>
+        <li><a href="#climate" data-i18n="nav.climate">Climate</a></li>
+        <li><a href="#crops" data-i18n="nav.crops">Crops</a></li>
+        <li><a href="#archetypes" data-i18n="nav.archetypes">Archetypes</a></li>
+        <li><a href="#collapse" data-i18n="nav.collapse">Collapse</a></li>
+        <li><a href="#guardrails" data-i18n="nav.guardrails">Guardrails</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5 data-i18n="foot.about">About</h5>
+      <ul>
+        <li><a href="https://psyverse.fun" target="_blank" rel="noopener">Psyverse</a></li>
+        <li><a href="https://github.com/gewenbo888/climate-civilization" target="_blank" rel="noopener">Source on GitHub</a></li>
+        <li><span data-i18n="foot.licence">Public-interest, non-commercial</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 · <span data-i18n="brand">Climate &amp; Civilization</span></span>
+    <span data-i18n="foot.note">Static · no backend · no tracking beyond aggregate visit counts</span>
+  </div>
+</footer>
+
+<!-- ============ MODAL ============ -->
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-content">
+    <button class="modal-close" id="modalClose" aria-label="Close">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M6 18L18 6"/></svg>
+    </button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+/* ============================================================
+   CLIMATE & CIVILIZATION — single-file static atlas
+   No backend, no AI APIs. All synthesis runs in the browser.
+   ============================================================ */
+
+/* ---------- i18n DICTIONARY ---------- */
+const I18N = {
+  en: {
+    brand: "Climate &amp; Civilization",
+    "nav.thesis": "Thesis", "nav.climate": "Climate", "nav.seasons": "Seasons", "nav.disease": "Disease",
+    "nav.crops": "Crops", "nav.geography": "Geography", "nav.archetypes": "Archetypes", "nav.axes": "Continents",
+    "nav.collapse": "Collapse", "nav.modern": "Modern", "nav.guardrails": "Guardrails",
+    "nav.modeler": "Modeler", "nav.glossary": "Glossary", "nav.faq": "FAQ",
+    "hero.badge": "Systems atlas · Adaptation, not hierarchy",
+    "hero.headline": "Climate is a <em>constraint</em>, never a destiny.",
+    "hero.sub": "A bilingual systems-level study of how climate, ecology, geography, and disease environments shape human societies — and a careful refusal of the deterministic and supremacist readings that have so often misused this material.",
+    "hero.ctaPrimary": "Begin the atlas",
+    "hero.ctaSecondary": "Open the modeler",
+    "th.eyebrow": "Central Thesis",
+    "th.title": "Different ecologies, different paths — none of them ranked.",
+    "th.quote": "Climate sets the stage and the props. The play is still written, performed, and re-imagined by the people on it.",
+    "th.body": "Human societies emerge under different ecological pressures — different growing seasons, disease loads, patterns of rainfall, distributions of arable land, accessible coastlines. These conditions shape what is easy, what is expensive, and what is unlikely. They do not, however, dictate which civilizations are \"advanced\" or \"primitive.\" Multiple development paths run through every climate band. The same biome has produced empire, federation, polycentric trade, hunter-gatherer continuity, and everything in between.",
+    "th.p1.t": "Constraint, not destiny", "th.p1.b": "Environment narrows possibility — it does not select outcomes.",
+    "th.p2.t": "Multiple paths", "th.p2.b": "The same ecology has produced very different social orders.",
+    "th.p3.t": "Adaptation, not rank", "th.p3.b": "Solutions are local. There is no universal civilizational ladder.",
+    "th.p4.t": "Multi-causal", "th.p4.b": "Climate, choice, contingency, and politics all carry weight.",
+    "m1.tag": "Climate & Survival Engine",
+    "m1.title": "Nine bands the species has had to make a life inside.",
+    "m1.intro": "Each zone has its own temperature window, rainfall pattern, growing season, and ecological productivity. These set the basic budget any society in the band has to balance: calories per hectare, days per year of stored energy, water arrivals, predator and parasite loads. Click a band to read the deeper card.",
+    "m2.tag": "Seasonal Pressure & Planning",
+    "m2.title": "When the year is uneven, the calendar becomes an institution.",
+    "m2.intro": "Different seasonality profiles ask different things of a society. Long winters reward storage and shared coordination; year-round growing seasons reward dispersed cultivation; arid pulse-rains reward mobility and trade. The solutions are plural — there is no single \"right\" answer to a hard winter, and many hard winters have produced very different polities.",
+    "m3.tag": "Disease & Ecological Constraint",
+    "m3.title": "Pathogen load is part of the climate budget.",
+    "m3.intro": "Disease environments — malaria belts, schistosomiasis zones, sleeping-sickness ranges, crowd diseases of dense cities — apply pressure on settlement, labor, and political form. This section maps how, while resisting the older colonial habit of using \"tropical disease\" as a shorthand for cultural inferiority. The pathogens are real; the moral inferences are not.",
+    "m4.tag": "Agricultural Civilization Layer",
+    "m4.title": "A grain is a labor regime in disguise.",
+    "m4.intro": "Wheat, rice, millet, maize, tubers, and pastoralism each ask for a different balance of water, hands, time, and coordination. The same family of plants has supported imperial bureaucracies, free peasant villages, and stateless confederations. Pay attention to the meters; resist the leap from \"more labor-intensive\" to \"more advanced.\"",
+    "m5.tag": "Geography & Connectivity",
+    "m5.title": "A river is a road. A mountain is a wall. A grassland is a highway in a different language.",
+    "m5.intro": "Geography determines the cost of moving people, ideas, food, and pathogens. Some features connect; some isolate; many do both at once, depending on technology. Each card pairs the connecting and the dividing face of one feature.",
+    "m6.tag": "Comparative Civilization Systems",
+    "m6.title": "Seven recognizable patterns — and seven against the urge to rank them.",
+    "m6.intro": "These are sketches, not categories. Each archetype names a recurring fit between an ecological profile and a kind of social order. None is \"more developed\" than another; each solves the local problem with the local affordances, and each has produced both flourishing and suffering in its own history.",
+    "m7.tag": "Hemisphere & Continental Structure",
+    "m7.title": "The shape of a continent biases the diffusion of ideas.",
+    "m7.intro": "Eurasia stretches east-to-west across similar latitudes, so domesticated species, calendars, and crops travel relatively easily. The Americas and Africa stretch north-to-south across many ecological zones, raising the cost of diffusion. This biases the speed of technological spread — but, as historians since Charles Mann have insisted, never the dignity, sophistication, or worth of any society on either continent.",
+    "m8.tag": "Climate Change & Collapse",
+    "m8.title": "When the climate budget tightens, brittle systems break first.",
+    "m8.intro": "Climate shocks rarely act alone. They expose existing inequalities, exhaust over-stretched supply chains, and accelerate political decisions that were already forming. These eight episodes show climate as accelerant, not author — the political and ecological choices made before and during the shock often mattered more than the shock itself.",
+    "m9.tag": "Modern Technology vs Climate Constraint",
+    "m9.title": "Industrial energy partially decouples societies from their biome.",
+    "m9.intro": "Cheap fossil energy, long-distance transport, refrigeration, antibiotics, and air conditioning let modern societies live in places they could not have sustained in 1800. Each technology buys distance from one constraint — and, almost always, accrues a new one. The decoupling is partial, asymmetric, and now itself climate-changing.",
+    "m10.tag": "Historical Complexity Guardrails",
+    "m10.title": "What this atlas refuses, in plain language.",
+    "m10.intro": "The relationship between climate and civilization has been misused for two centuries to justify imperial hierarchies, forced labor, and the moral ranking of peoples. This page is built with that history in front of it. Below: what we reject, what we affirm, and the scholarly traditions we read alongside.",
+    "g.reject": "We reject", "g.affirm": "We affirm",
+    "g.schoolsTitle": "Read alongside",
+    "md.eyebrow": "System Modeler",
+    "md.title": "Six dimensions, one local sketch.",
+    "md.intro": "Pick a value for each of six environmental dimensions. The modeler will sketch the kind of social, economic, and infrastructural pressures a society in that profile is likely to face — and gesture at multiple historical responses to each one. It is a thinking aid, not a forecast.",
+    "md.run": "Synthesize", "md.reset": "Reset",
+    "md.disclaim": "⚠ Local rule-based synthesis · runs in the browser · no remote AI is called",
+    "md.empty": "Pick a value in every dimension to synthesize a sketch.",
+    "md.archeOut": "Likely social profile",
+    "md.summaryOut": "Pressures and possibilities",
+    "md.echoesOut": "Historical echoes (illustrative, not predictions)",
+    "gl.eyebrow": "Glossary", "gl.title": "Twelve terms the rest of the atlas leans on.",
+    "fq.eyebrow": "FAQ", "fq.title": "Honest answers, including the uncomfortable ones.",
+    "foot.tag": "A bilingual systems-level atlas of how climate, ecology, and geography shape human societies — built to study adaptation, refuse hierarchy, and respect plural development paths.",
+    "foot.modules": "Modules", "foot.about": "About",
+    "foot.licence": "Public-interest, non-commercial",
+    "foot.note": "Static · no backend · no tracking beyond aggregate visit counts",
+    "zone.season": "Growing season", "zone.rain": "Rainfall", "zone.temp": "Temperature", "zone.npp": "Productivity",
+    "zone.afford": "Affords", "zone.cost": "Costs", "zone.examples": "Recurring examples",
+    "season.label": "Strain", "season.outcomes": "Common adaptive outcomes",
+    "disease.burden": "Burden index", "disease.implication": "Civic implication",
+    "crop.water": "Water", "crop.labor": "Labor", "crop.calorie": "Calories/ha", "crop.season": "Seasonality",
+    "crop.org": "Often associated with",
+    "geo.connects": "Connects", "geo.divides": "Divides",
+    "arche.examples": "Recurring examples", "arche.strengths": "Strengths", "arche.tensions": "Tensions",
+    "axes.bias": "Diffusion bias",
+    "collapse.lesson": "Reading",
+    "decouple.caveat": "But"
+  },
+  zh: {
+    brand: "气候与文明",
+    "nav.thesis": "命题", "nav.climate": "气候", "nav.seasons": "季节", "nav.disease": "疾病",
+    "nav.crops": "作物", "nav.geography": "地理", "nav.archetypes": "原型", "nav.axes": "大陆轴",
+    "nav.collapse": "崩溃", "nav.modern": "现代", "nav.guardrails": "护栏",
+    "nav.modeler": "建模器", "nav.glossary": "术语", "nav.faq": "问答",
+    "hero.badge": "系统图谱 · 适应而非高低",
+    "hero.headline": "气候是<em>约束</em>，从不是命运。",
+    "hero.sub": "一份双语的系统级研究：气候、生态、地理与疾病环境如何塑造人类社会；同时谨慎地拒绝那些常被滥用的决定论与种族主义读法。",
+    "hero.ctaPrimary": "进入图谱", "hero.ctaSecondary": "打开建模器",
+    "th.eyebrow": "中心命题",
+    "th.title": "不同的生态，不同的道路——没有高低之分。",
+    "th.quote": "气候摆好舞台与道具。剧本仍由台上的人书写、演出、再次想象。",
+    "th.body": "人类社会是在不同生态压力中生长出来的——不同的生长季、疾病负荷、降雨节律、可耕地分布、可进入的海岸线。这些条件塑造了「容易做什么」「代价是什么」「不太可能是什么」。但它们并不裁定哪种文明「先进」或「原始」。每一条气候带都走出过多种发展路径。同一生态里，曾产生过帝国、联邦、多中心贸易、延续的狩猎—采集社会，以及它们之间的一切。",
+    "th.p1.t": "约束，而非命运", "th.p1.b": "环境收窄可能空间，但不替我们选择结果。",
+    "th.p2.t": "多重路径", "th.p2.b": "同一种生态曾产生过截然不同的社会秩序。",
+    "th.p3.t": "适应，而非排名", "th.p3.b": "答案是地方性的。不存在一架普遍的文明阶梯。",
+    "th.p4.t": "多因素", "th.p4.b": "气候、选择、偶然性与政治都各有分量。",
+    "m1.tag": "气候与生存引擎",
+    "m1.title": "九条人类不得不在其中安身的气候带。",
+    "m1.intro": "每条气候带都有其温度区间、降雨模式、生长季与生态生产力。它们规定了任何社会必须平衡的基本预算：每公顷热量、每年可储能日数、水的到达节律、捕食者与寄生者负担。点击任一带可阅读更深的卡片。",
+    "m2.tag": "季节压力与规划",
+    "m2.title": "当一年并不均匀，日历就成为制度。",
+    "m2.intro": "不同的季节剖面对社会提出不同要求。漫长冬季奖励储存与共同协调；终年生长季奖励分散耕作；干旱区脉冲降雨奖励流动与贸易。解决方案是多元的——艰难冬季并不只有一种「正确」的应对，许多艰难冬季产生过截然不同的政体。",
+    "m3.tag": "疾病与生态约束",
+    "m3.title": "病原负荷也是气候预算的一部分。",
+    "m3.intro": "疾病环境——疟疾带、血吸虫病区、昏睡病分布、稠密城市的群居病——会对定居方式、劳动组织与政治形态施压。本节把它们绘出，同时拒绝那种用「热带病」做文化低劣速记的旧殖民习惯。病原是真实的；那种道德推论却不是。",
+    "m4.tag": "农业文明层",
+    "m4.title": "一种谷物，是一种伪装的劳动制度。",
+    "m4.intro": "小麦、稻、粟、玉米、薯芋与畜牧，各自要求不同的水、人手、时间与协调比例。同一类作物，曾支撑过帝国官僚、自由小农村庄与无国家的部落联合。请看比例尺；拒绝从「更劳动密集」滑向「更先进」的跳跃。",
+    "m5.tag": "地理与连通性",
+    "m5.title": "河是路。山是墙。草原是另一种语言里的高速。",
+    "m5.intro": "地理决定移动人、思想、食物与病原的成本。有些特征连通，有些隔绝；许多因技术变化而同时是两者。每张卡片把一种地理特征「连通」与「分隔」的两面并置。",
+    "m6.tag": "比较文明系统",
+    "m6.title": "七种可识别的样态——也是七个反对排名的理由。",
+    "m6.intro": "这些是草图，不是分类。每种原型命名一种生态剖面与社会秩序之间反复出现的契合。没有哪种「更发达」；每一种都用本地的可能性解决了本地的问题，每一种也都在自己的历史里同时产生过繁荣与苦难。",
+    "m7.tag": "半球与大陆结构",
+    "m7.title": "大陆形状偏向了思想的扩散。",
+    "m7.intro": "欧亚大陆呈东西走向，跨越相似纬度——驯化物种、历法、作物因此较易传播。美洲与非洲多为南北走向、跨越多种生态带，扩散成本上升。这倾斜的是技术传播的速度——但绝不是任一大陆任一社会的尊严、复杂性或价值。这是查尔斯·曼以来历史学家反复强调的。",
+    "m8.tag": "气候变化与崩溃",
+    "m8.title": "气候预算紧张时，最先断的是脆弱的系统。",
+    "m8.intro": "气候冲击很少独自行动。它揭露既有不平等，耗尽过度延伸的供应链，加速早已酝酿的政治决定。下面八例展示了气候作为「催化剂而非作者」——冲击之前与之中所做的政治与生态选择，往往比冲击本身更具决定性。",
+    "m9.tag": "现代技术与气候约束",
+    "m9.title": "工业能源把社会从其生态中部分解耦。",
+    "m9.intro": "便宜的化石能源、远距离运输、冷链、抗生素与空调，让现代社会生活在 1800 年无法支撑的地方。每一项技术都买下与某一约束的距离——也几乎都积累了一项新的约束。这种解耦是部分的、不对称的，并且正在自我改变气候。",
+    "m10.tag": "历史复杂性护栏",
+    "m10.title": "本图谱所拒绝的，明明白白说出来。",
+    "m10.intro": "两个世纪以来，「气候与文明」的关系一再被滥用，为帝国等级、强迫劳动与族群的道德排名提供借口。本页正是在这段历史前面构建的。下面：我们拒绝什么、肯定什么、以及与之并读的学术传统。",
+    "g.reject": "我们拒绝", "g.affirm": "我们肯定",
+    "g.schoolsTitle": "并读的传统",
+    "md.eyebrow": "系统建模器",
+    "md.title": "六个维度，一份本地草图。",
+    "md.intro": "为六个环境维度各选一个值。建模器会粗描该剖面下社会可能面对的压力与可能性，并对每一项指出多种历史回应。它是思考助手，不是预测。",
+    "md.run": "合成", "md.reset": "重置",
+    "md.disclaim": "⚠ 本地基于规则的合成 · 在浏览器中运行 · 不调用任何远端 AI",
+    "md.empty": "请为每个维度都选一个值，再合成草图。",
+    "md.archeOut": "可能的社会剖面",
+    "md.summaryOut": "压力与可能性",
+    "md.echoesOut": "历史回响（示意，非预测）",
+    "gl.eyebrow": "术语", "gl.title": "图谱其余部分倚赖的十二个词。",
+    "fq.eyebrow": "问答", "fq.title": "诚实的回答，包括令人不适的那些。",
+    "foot.tag": "一份双语的、系统级的图谱：气候、生态与地理如何塑造人类社会——为研究适应、拒绝高低、尊重多元发展路径而建。",
+    "foot.modules": "模块", "foot.about": "关于",
+    "foot.licence": "公益性 · 非商业",
+    "foot.note": "静态 · 无后端 · 仅有聚合访问量",
+    "zone.season": "生长季", "zone.rain": "降雨", "zone.temp": "温度", "zone.npp": "生产力",
+    "zone.afford": "可承担", "zone.cost": "代价", "zone.examples": "反复出现的例子",
+    "season.label": "压力", "season.outcomes": "常见的适应性结果",
+    "disease.burden": "负荷指数", "disease.implication": "公共意涵",
+    "crop.water": "水", "crop.labor": "劳力", "crop.calorie": "热量/公顷", "crop.season": "季节性",
+    "crop.org": "常关联的社会形态",
+    "geo.connects": "连通", "geo.divides": "分隔",
+    "arche.examples": "反复出现的例子", "arche.strengths": "优势", "arche.tensions": "张力",
+    "axes.bias": "扩散偏置",
+    "collapse.lesson": "解读",
+    "decouple.caveat": "但"
+  }
+};
+
+/* ---------- DATA TABLES ---------- */
+
+/* Module 1: Climate zones */
+const ZONES = [
+  { id: 'arctic', color: '#6ea0c4', latlon: '60–90° · NPP very low',
+    en: { t: 'Arctic & Subarctic', desc: 'Cold the year round; almost no growing season; energy comes from sea, ice edge, and migrating herds.',
+          season: '0–60 days', rain: '100–400 mm', temp: '−30 to +10 °C', npp: 6,
+          aff: ['Mobility, social density of small bands', 'Deep traditional ecological knowledge'],
+          cost: ['Cropping, dense settlement, surplus storage'],
+          ex: ['Inuit, Sámi, Yupik, Even, Evenk, Chukchi'] },
+    zh: { t: '北极与亚北极', desc: '终年寒冷；几无生长季；能量来自海洋、冰缘与迁徙兽群。',
+          season: '0–60 天', rain: '100–400 毫米', temp: '−30 至 +10 °C', npp: 6,
+          aff: ['流动性、小群落的高强度社会性', '深厚的本土生态知识'],
+          cost: ['耕作、密集定居、大量储粮'],
+          ex: ['因纽特、萨米、尤皮克、埃文、鄂温克、楚科奇'] } },
+  { id: 'boreal', color: '#4ea284', latlon: '50–65° · NPP low',
+    en: { t: 'Boreal & Cold-temperate', desc: 'Long, hard winters; short intense summers; conifer forests; rivers freeze. Storage is non-negotiable.',
+          season: '90–150 days', rain: '300–700 mm', temp: '−15 to +20 °C', npp: 28,
+          aff: ['Storage culture, communal coordination, durable shelter craft'],
+          cost: ['Year-round dispersed cropping; thin pastures'],
+          ex: ['Forest-zone Slavic and Finno-Ugric communities, Athabaskan, Tungusic peoples'] },
+    zh: { t: '寒带与冷温带', desc: '冬长而硬，夏短而烈；针叶林广布；河流封冻。储存不容讨价。',
+          season: '90–150 天', rain: '300–700 毫米', temp: '−15 至 +20 °C', npp: 28,
+          aff: ['储存文化、社群协调、耐用居所工艺'],
+          cost: ['全年分散耕作；牧草贫瘠'],
+          ex: ['林区斯拉夫与芬乌民族、阿萨巴斯卡人、通古斯诸族'] } },
+  { id: 'temperate', color: '#7fb985', latlon: '30–55° · NPP moderate-high',
+    en: { t: 'Cool-temperate (humid)', desc: 'Reliable seasons, deep soils, mid-strength rainfall; wheat, rye, oats, mixed forest.',
+          season: '180–250 days', rain: '600–1200 mm', temp: '0 to +25 °C', npp: 60,
+          aff: ['Polyculture, mixed farming, dense literate towns'],
+          cost: ['Pulse rains; recurring crowd-disease epidemics'],
+          ex: ['Western Europe, Korean peninsula, Northeastern North America, parts of Argentina'] },
+    zh: { t: '冷温带（湿润）', desc: '季节稳定、土层深厚、降雨中等；麦、黑麦、燕麦、混交林。',
+          season: '180–250 天', rain: '600–1200 毫米', temp: '0 至 +25 °C', npp: 60,
+          aff: ['多种作物兼营、识字密集的小镇网络'],
+          cost: ['季节性脉冲降雨；周期性群居病疫'],
+          ex: ['西欧、朝鲜半岛、北美东北部、阿根廷部分地区'] } },
+  { id: 'mediterranean', color: '#c8a554', latlon: '30–45° · seasonal',
+    en: { t: 'Mediterranean', desc: 'Mild wet winters, dry hot summers; olives, vines, wheat; thin soils on terraced slopes.',
+          season: '200–300 days', rain: '300–900 mm', temp: '+5 to +35 °C', npp: 45,
+          aff: ['Polyculture, urban-rural coast trade, terraced agriculture'],
+          cost: ['Drought, soil erosion, deforestation pressure'],
+          ex: ['Greek polities, Levantine cities, Roman frontier, Andalusi al-Andalus, coastal Chile'] },
+    zh: { t: '地中海型', desc: '冬季温润、夏季干热；橄榄、葡萄、麦；坡地薄土多梯田。',
+          season: '200–300 天', rain: '300–900 毫米', temp: '+5 至 +35 °C', npp: 45,
+          aff: ['多种兼营、城乡海岸贸易、梯田农业'],
+          cost: ['干旱、水土流失、伐林压力'],
+          ex: ['希腊城邦、黎凡特诸城、罗马边境、安达卢西、智利沿海'] } },
+  { id: 'arid', color: '#d29c5b', latlon: '15–35° · NPP low',
+    en: { t: 'Hot desert & Arid', desc: 'Few rains; oases, wadis, and underground water rule; mobility is wealth.',
+          season: 'oasis-only', rain: '<250 mm', temp: '0 to +50 °C', npp: 8,
+          aff: ['Caravan trade, oasis cities, mobile herders, vertical wells'],
+          cost: ['Dense rainfed agriculture; large fixed populations away from water'],
+          ex: ['Sogdian, Saharan, Bedouin, Mongolian Gobi networks'] },
+    zh: { t: '热带沙漠与干旱区', desc: '雨水稀少；绿洲、河谷与地下水主宰；流动即财富。',
+          season: '仅在绿洲', rain: '<250 毫米', temp: '0 至 +50 °C', npp: 8,
+          aff: ['驼商贸易、绿洲城市、流动牧民、竖井灌溉（坎儿井）'],
+          cost: ['脱离水源的稠密旱作农业、大型定居人口'],
+          ex: ['粟特、撒哈拉、贝都因、戈壁草原网络'] } },
+  { id: 'savanna', color: '#cb934a', latlon: '5–20° · seasonal-tropical',
+    en: { t: 'Tropical savanna', desc: 'Strong wet/dry seasons; grass and scattered trees; pastoralism mixes with cereal-tuber farming.',
+          season: '120–220 days', rain: '500–1500 mm', temp: '+18 to +35 °C', npp: 50,
+          aff: ['Mixed pastoral-agricultural states, regional trade'],
+          cost: ['Drought cycles, livestock disease, locust outbreaks'],
+          ex: ['Sahel kingdoms, Great Lakes states, Llanos peoples'] },
+    zh: { t: '热带稀树草原', desc: '强烈干湿季；草地与散生乔木；牧业与谷—薯农业并行。',
+          season: '120–220 天', rain: '500–1500 毫米', temp: '+18 至 +35 °C', npp: 50,
+          aff: ['牧—农混合国家、地区贸易'],
+          cost: ['干旱周期、牲畜疫病、蝗灾'],
+          ex: ['萨赫勒诸王国、大湖区国家、亚诺斯诸族'] } },
+  { id: 'tropical', color: '#3a8b6c', latlon: '0–10° · NPP very high',
+    en: { t: 'Tropical wet (rainforest)', desc: 'Year-round growing season; spectacular biomass; high parasite and pathogen loads; thin tropical soils.',
+          season: '300–365 days', rain: '1500–4000 mm', temp: '+22 to +32 °C', npp: 95,
+          aff: ['Year-round subsistence, agroforestry, river-network polities'],
+          cost: ['Bulk grain storage, large fixed cities, durable iron tools (when humidity is severe)'],
+          ex: ['Amazonian terra-preta societies, Maya forest cities, Khmer, Yoruba forest states'] },
+    zh: { t: '热带湿润（雨林）', desc: '终年可生长；生物量惊人；寄生与病原负荷高；热带土层薄。',
+          season: '300–365 天', rain: '1500–4000 毫米', temp: '+22 至 +32 °C', npp: 95,
+          aff: ['终年生计、林农复合、依河网组织的政体'],
+          cost: ['大量粮食储存、固定大城市、潮湿环境下的耐用铁器'],
+          ex: ['亚马逊黑土社会、玛雅雨林城市、高棉、约鲁巴林地诸国'] } },
+  { id: 'montane', color: '#a3a3a3', latlon: 'high elevation · cool',
+    en: { t: 'Mountain & Highland', desc: 'Cool, vertical, oxygen-thin; ecological zones stack within walking distance — "vertical archipelago."',
+          season: 'varies by elevation', rain: 'varies', temp: '−5 to +20 °C', npp: 30,
+          aff: ['Vertical agriculture, kin-based labor exchange, terraces, freeze-dried storage'],
+          cost: ['Long-haul wheel transport, large cavalry forces, dense lowland-style cities'],
+          ex: ['Andean Inca and pre-Inca, Tibetan plateau, Ethiopian highlands, Caucasus'] },
+    zh: { t: '山地与高原', desc: '凉、竖向、空气稀薄；生态带在步行距离内层叠——「垂直群岛」。',
+          season: '随海拔而异', rain: '随海拔而异', temp: '−5 至 +20 °C', npp: 30,
+          aff: ['垂直农业、亲族劳动互助、梯田、冷冻干燥储存'],
+          cost: ['长途轮式运输、大规模骑兵、低地式密集城市'],
+          ex: ['安第斯印加与前印加、青藏高原、埃塞俄比亚高地、高加索'] } },
+  { id: 'steppe', color: '#bdb277', latlon: '40–55° · grassland',
+    en: { t: 'Steppe & Grassland', desc: 'Vast grass, low rainfall, cold winters; wheel, horse, and felt are technologies of the biome.',
+          season: '120–180 days', rain: '250–500 mm', temp: '−25 to +30 °C', npp: 35,
+          aff: ['Mobile pastoralism, large-scale cavalry, long-distance trade brokerage'],
+          cost: ['Dense grain agriculture, fixed temple-city economies'],
+          ex: ['Scythian, Xiongnu, Turkic, Mongol, Cossack steppe federations'] },
+    zh: { t: '草原与温带草地', desc: '辽阔的草、降水稀少、冬季严寒；轮、马、毡是这一生态的技术。',
+          season: '120–180 天', rain: '250–500 毫米', temp: '−25 至 +30 °C', npp: 35,
+          aff: ['流动畜牧、大规模骑兵、长途贸易经纪'],
+          cost: ['稠密谷物农业、固定的庙—城经济'],
+          ex: ['斯基泰、匈奴、突厥、蒙古、哥萨克草原联合'] } }
+];
+
+/* Module 2: Seasonal pressure archetypes */
+const PRESSURE = [
+  { id: 'long-winter', strain: 'High',
+    monthsColor: ['#6ea0c4','#6ea0c4','#6ea0c4','#a8be8a','#cca74d','#cca74d','#cca74d','#cca74d','#a8be8a','#6ea0c4','#6ea0c4','#6ea0c4'],
+    en: { t: 'Long-winter forager-storer', body: 'Most of the calorie budget is harvested in a four-month window and carried through eight months of cold. Storage, fermentation, salting, drying, and shared-cellar trust are infrastructure.', out: 'Communal grain pits, monastic granaries, stored-fish economies, fire-curated woodlands, taxed harvests.' },
+    zh: { t: '漫长冬季的采—存者', body: '一年的热量大多在四个月窗口收获，要带过八个月寒冷。储存、发酵、腌制、风干，以及共仓制度的信任，本身就是基础设施。', out: '社区粮窖、修道院谷仓、鱼类储存经济、被火塑造的林地、征实物税的丰收。' } },
+  { id: 'river-flood', strain: 'Predictable',
+    monthsColor: ['#cca74d','#cca74d','#a8be8a','#3a8b6c','#3a8b6c','#3a8b6c','#3a8b6c','#a8be8a','#a8be8a','#cca74d','#cca74d','#cca74d'],
+    en: { t: 'Predictable-flood riverine', body: 'A river arrives on schedule, depositing fresh silt; surplus is dense and dependable; calendars and irrigation arbitration become priestly, then bureaucratic.', out: 'Hydraulic states, professional astronomy, granary-temple complexes, written law, dense tax-fed cities.' },
+    zh: { t: '可预测洪水的河流型', body: '河水按时到来，带来新土；剩余密集而可靠；历法与水利仲裁先成祭司之事，再成官僚之事。', out: '水利型国家、专业天文学、仓—庙复合体、成文法、税养的稠密城市。' } },
+  { id: 'mediterranean', strain: 'Moderate',
+    monthsColor: ['#a8be8a','#a8be8a','#a8be8a','#cca74d','#d29c5b','#d29c5b','#d29c5b','#d29c5b','#cca74d','#a8be8a','#a8be8a','#a8be8a'],
+    en: { t: 'Mediterranean polycultural', body: 'A wet winter and dry summer encourage three-crop combinations (cereal + olive + vine), terraced slopes, and small-scale shipping along a coast where every harbor faces another harbor.', out: 'City-states, polycentric trade leagues, polycultural smallholder farms, civic culture of the agora.' },
+    zh: { t: '地中海多种兼营型', body: '冬湿夏干鼓励「谷+油橄榄+葡萄」三作组合，鼓励梯田，鼓励一座港口望向另一座港口的小规模航运。', out: '城邦、多中心贸易联盟、多种兼营的小农、市集式公共文化。' } },
+  { id: 'arid-pulse', strain: 'Variable',
+    monthsColor: ['#d29c5b','#d29c5b','#d29c5b','#cca74d','#cca74d','#d29c5b','#d29c5b','#cca74d','#cca74d','#d29c5b','#d29c5b','#d29c5b'],
+    en: { t: 'Arid pulse-rain mobile', body: 'Rain arrives in a thin pulse, sometimes; herds and people move on schedules tuned to grass and water tables. Settlement clusters around oases and trade choke-points.', out: 'Caravan economies, oasis polities, religious networks providing inter-tribal law, vertical wells.' },
+    zh: { t: '干旱区脉冲降雨流动型', body: '降雨呈薄脉冲、时有时无；牲畜与人按草与地下水的节奏迁移。定居聚集在绿洲与贸易要冲。', out: '驼商经济、绿洲政体、提供部际法律的宗教网络、坎儿井等竖井灌溉。' } },
+  { id: 'tropical-yearround', strain: 'Steady',
+    monthsColor: ['#3a8b6c','#3a8b6c','#3a8b6c','#3a8b6c','#3a8b6c','#3a8b6c','#3a8b6c','#3a8b6c','#3a8b6c','#3a8b6c','#3a8b6c','#3a8b6c'],
+    en: { t: 'Tropical year-round', body: 'No hungry season, but no annual storage incentive either. Dispersed gardens, agroforestry, and river-corridor networks displace the storage-and-empire logic.', out: 'Polyculture villages, manioc-based food security, river-network polities, sophisticated boat technology.' },
+    zh: { t: '热带终年型', body: '没有饥饿季，但也没有年度储存的诱因。分散的园圃、林农复合、沿河走廊网络，替代了「储粮—帝国」的逻辑。', out: '多种兼营村落、以木薯为底的粮食安全、沿河网组织的政体、精巧的舟船技术。' } },
+  { id: 'steppe-pasture', strain: 'High',
+    monthsColor: ['#6ea0c4','#6ea0c4','#a8be8a','#a8be8a','#a8be8a','#a8be8a','#a8be8a','#a8be8a','#a8be8a','#cca74d','#6ea0c4','#6ea0c4'],
+    en: { t: 'Steppe seasonal pasture', body: 'Grass quality shifts dramatically across the year; herds must move; a kin-based confederation can scale to imperial size in seasons, then disaggregate as fast.', out: 'Mobile aristocracies, cavalry-based diplomacy, brokered trade across sedentary states, ritualized lineage.' },
+    zh: { t: '草原季节性牧场型', body: '草质一年内剧烈变化；畜群必须迁徙；亲族联合可在数个季节内扩展到帝国规模，也可以同样快地解散。', out: '流动贵族、以骑兵为底的外交、跨定居国家的贸易经纪、仪式化的世系。' } }
+];
+
+/* Module 3: Disease environments */
+const DISEASE = [
+  { id: 'tropical-low', burden: 88,
+    en: { t: 'Tropical lowland', body: 'Year-round warmth, standing water, and dense biota maintain malaria, schistosomiasis, helminths, sleeping sickness, and viral hemorrhagic reservoirs at high baseline levels.',
+          impl: 'Population dispersal at smaller patch sizes; high investment in herbal pharmacopoeia and ritual medicine; immunity acquired in childhood can become a labor-distribution asset.' },
+    zh: { t: '热带低地', body: '终年温暖、滞留水体与浓密生物群，使疟疾、血吸虫病、蠕虫病、昏睡病与病毒性出血热在高基线维持。',
+          impl: '人口以较小斑块分散；草药学与仪式医学投入很大；童年获得的免疫力可成为劳动力分布的因素。' } },
+  { id: 'temperate', burden: 42,
+    en: { t: 'Temperate humid', body: 'Lower endemic load, but periodic cold-season spikes of respiratory and crowd diseases (smallpox, plague, influenza) once urbanization passes a threshold.',
+          impl: 'Cities must invest in quarantine, sanitation, and medical bureaucracies; epidemic mortality periodically resets political and economic structures.' },
+    zh: { t: '温带湿润', body: '常态负荷较低，但城市化超过阈值后，冬季呼吸道与群居病（天花、鼠疫、流感）会周期性上扬。',
+          impl: '城市必须投资检疫、卫生与医疗官僚；流行性死亡率周期性地「重置」政治与经济结构。' } },
+  { id: 'arid', burden: 26,
+    en: { t: 'Arid', body: 'Low pathogen baseline, but acute waterborne risk concentrated around scarce water sources; trade caravans become long-distance disease vectors.',
+          impl: 'Strong norms around water purity; quarantine practices in caravan junctions; religious health codes often co-evolve with trade networks.' },
+    zh: { t: '干旱区', body: '病原基线低，但水源稀缺处的急性水媒风险高；商队成为长距离病媒。',
+          impl: '关于水洁的强规范；商队枢纽处形成检疫习惯；宗教式健康律例常与贸易网络共同演化。' } },
+  { id: 'highland', burden: 18,
+    en: { t: 'Highland & cool montane', body: 'Many vectors absent at altitude; pathogen load is low but populations are vulnerable when contact with lowland networks intensifies.',
+          impl: 'Highland populations historically thrive at the cost of high vulnerability to imported epidemics — a major part of post-1492 American demographics.' },
+    zh: { t: '高原与凉山地', body: '高海拔许多病媒缺席；病原负荷低，但与低地网络的接触加深时人群脆弱性陡升。',
+          impl: '高原人口历史上以「易受输入流行病」为代价获得相对低负荷——这是 1492 年后美洲人口学的主要因素之一。' } }
+];
+
+/* Module 4: Crops */
+const CROPS = [
+  { id: 'wheat', glyph: '禾',
+    en: { t: 'Wheat / Barley / Rye', water: 30, labor: 45, cal: 55, season: 25,
+          org: 'Has supported nuclear-family farms, manorial estates, free peasant villages, and centralized empires. The grain is flexible; the polity around it is not the grain\'s fault.' },
+    zh: { t: '小麦 / 大麦 / 黑麦', water: 30, labor: 45, cal: 55, season: 25,
+          org: '曾支撑过核心家庭农场、领主庄园、自由小农村庄与中央集权帝国。谷物是灵活的；其上层政治体并不是谷物的「错」。' } },
+  { id: 'rice', glyph: '稻',
+    en: { t: 'Wet-rice (paddy)', water: 90, labor: 88, cal: 80, season: 60,
+          org: 'Irrigation water-sharing creates dense, reciprocal village obligations. Has co-existed with imperial bureaucracy, free villages (e.g. parts of SE Asia), and stateless deltas.' },
+    zh: { t: '水稻（水田）', water: 90, labor: 88, cal: 80, season: 60,
+          org: '灌溉用水共享催生稠密互惠的村落义务。曾与帝国官僚、自由村落（如东南亚部分地区）、无国家的三角洲并存。' } },
+  { id: 'millet', glyph: '粟',
+    en: { t: 'Millet / Sorghum', water: 35, labor: 42, cal: 38, season: 35,
+          org: 'Drought-tolerant. Underwrote both the early Yellow River Neolithic and Sahelian smallholders; rarely the basis of imperial granaries, often the basis of resilient mosaic farms.' },
+    zh: { t: '粟 / 黍 / 高粱', water: 35, labor: 42, cal: 38, season: 35,
+          org: '耐旱。既支撑了黄河流域的新石器时代，也支撑了萨赫勒小农；很少是帝国仓廪的基础，常是有韧性的「拼盘」农场的基础。' } },
+  { id: 'maize', glyph: '玉',
+    en: { t: 'Maize', water: 50, labor: 55, cal: 70, season: 35,
+          org: 'High calorie return; tolerates wide range. Central to Mesoamerican city-states, Andean valleys, and post-Columbian global agriculture; intercrops with beans-and-squash for nitrogen balance.' },
+    zh: { t: '玉米', water: 50, labor: 55, cal: 70, season: 35,
+          org: '热量回报高、对环境宽容。中美洲城邦、安第斯谷地的核心；玉米—豆—南瓜的间作维持氮平衡；哥伦布交换后成为全球作物。' } },
+  { id: 'tubers', glyph: '薯',
+    en: { t: 'Tubers (manioc, yam, potato)', water: 60, labor: 35, cal: 60, season: 80,
+          org: 'Stored in the ground; resists raids; underwrites year-round subsistence in tropical and Andean systems. Often invisible to tax-collectors — sometimes a feature.' },
+    zh: { t: '薯类（木薯、山药、马铃薯）', water: 60, labor: 35, cal: 60, season: 80,
+          org: '可在土中储存，抗劫掠；支撑热带与安第斯系统的终年生计。常对收税官「隐形」——有时正是其特征。' } },
+  { id: 'pastoral', glyph: '畜',
+    en: { t: 'Pastoral (cattle / sheep / yak)', water: 25, labor: 28, cal: 20, season: 70,
+          org: 'Mobile capital. Compatible with stateless confederations, kin-based aristocracies, and (when paired with cavalry) with very large empires of conquest and brokerage.' },
+    zh: { t: '畜牧（牛 / 羊 / 牦牛）', water: 25, labor: 28, cal: 20, season: 70,
+          org: '可移动的资本。可与无国家联合、以亲族为底的贵族体并存；与骑兵结合时，也可形成极大的征服与经纪型帝国。' } }
+];
+
+/* Module 5: Geography features */
+const GEO = [
+  { en: { t: 'Navigable rivers', conn: 'Bulk transport at one-tenth the cost of land carriage; standardized markets along the corridor; lower invasion costs.', div: 'Cuts seasonal valleys; flood years; downstream-upstream water rights; channel diseases (schistosomiasis, river blindness).' },
+    zh: { t: '可通航的河流', conn: '大宗运输成本仅为陆运十分之一；走廊上市场标准化；入侵成本低。', div: '季节性切割河谷；洪水年；上下游水权之争；带来河流疾病（血吸虫病、盘尾丝虫病）。' } },
+  { en: { t: 'Coastlines & harbors', conn: 'Trade at scale, language exchange, technology import; fishing surplus; refugee passages.', div: 'Storm exposure; piracy; salinization; cultural anxiety about "outside" influences.' },
+    zh: { t: '海岸线与港口', conn: '规模化贸易、语言交换、技术引入；渔业盈余；难民通道。', div: '风暴暴露；海盗；盐化；对「外来」影响的文化焦虑。' } },
+  { en: { t: 'High mountains', conn: 'Vertical ecological stacking ("vertical archipelago"); natural fortification; refuge zones for minorities.', div: 'High passage cost; fragmented sub-economies; communication lag; political fragmentation.' },
+    zh: { t: '高山', conn: '垂直生态层叠（「垂直群岛」）；天然防御工事；少数群体的避难空间。', div: '通行成本高；子经济碎裂；通讯滞后；政治碎片化。' } },
+  { en: { t: 'Grasslands / steppe', conn: 'Long-distance horseback diplomacy; trans-continental Silk-style brokerage; rapid information networks.', div: 'Vulnerable to mobile raiders; sedentary states must build long fortifications; epidemic corridors during expansions.' },
+    zh: { t: '草原 / 温带草地', conn: '远距离的骑乘外交；横贯大陆的「丝路式」贸易经纪；信息网络迅捷。', div: '易受流动劫掠者侵袭；定居国家必须修长城；扩张期间是流行病走廊。' } },
+  { en: { t: 'Deserts as connectors', conn: 'Caravan trade, religious pilgrim networks, durable cultural memory in oases.', div: 'High water cost; raids; isolated polities; demographic ceilings.' },
+    zh: { t: '作为连通体的沙漠', conn: '驼商贸易、宗教朝圣网络、绿洲中持久的文化记忆。', div: '高水成本；劫掠；孤立的政体；人口上限。' } },
+  { en: { t: 'Island archipelagos', conn: 'Maritime navigation skills; specialised port cities; protected biodiversity reservoirs.', div: 'Restricted gene/idea pools; vulnerable to single-crop or single-disease shocks; resource-scarce statecraft.' },
+    zh: { t: '岛链', conn: '航海技能；专业化港口城市；被保护的生物多样性蓄水池。', div: '基因/思想池受限；对单一作物或单一疫病冲击脆弱；资源稀缺型治理。' } },
+  { en: { t: 'Forest interiors', conn: 'Agroforestry; medicinal plant economies; refuge from extractive states.', div: 'Slow movement; episode-based contact with neighbours; chronic underestimation by outside chroniclers.' },
+    zh: { t: '林地内陆', conn: '林农复合；药用植物经济；从汲取型国家中避难的空间。', div: '行进缓慢；与邻人接触呈片段式；常被外部史家低估。' } },
+  { en: { t: 'Plateaus', conn: 'Compact, defensible polities; consistent climate buffer; vertical migration safety valve.', div: 'Limited carrying capacity; logistical isolation; sometimes outside the awareness of lowland neighbours.' },
+    zh: { t: '高原', conn: '紧凑、易守的政体；气候缓冲稳定；竖向迁徙的安全阀。', div: '承载力有限；物流孤立；有时被低地邻人忽视。' } }
+];
+
+/* Module 6: Civilization archetypes */
+const ARCHETYPES = [
+  { color: '#7fb985',
+    en: { biome: 'Temperate · agrarian', t: 'Temperate agrarian state', tagline: 'Wheat, plough, town.', ex: 'Han, Roman, Mughal, Frankish, Joseon',
+          str: ['Surplus storage and law','Literate professional bureaucracy','Mass armies'],
+          ten: ['Inequality between landlords & cultivators','Vulnerability to crop-disease shocks','Often expansionist'] },
+    zh: { biome: '温带 · 农业', t: '温带农业国家', tagline: '麦、犁、城邑。', ex: '汉、罗马、莫卧儿、法兰克、朝鲜',
+          str: ['余粮、法度','识字的专业官僚','大规模军队'],
+          ten: ['地主与耕者之间的不平等','作物—疫病冲击下的脆弱','常带扩张性'] } },
+  { color: '#6ea0c4',
+    en: { biome: 'Riverine · hydraulic', t: 'Hydraulic river civilization', tagline: 'A flood is a calendar.', ex: 'Egypt, Sumer, Indus, Yellow River, Cambodia',
+          str: ['Predictable surplus','Astronomy, irrigation engineering','Monumental construction'],
+          ten: ['Centralization risks brittleness','Salinization of soils','Concentration of priestly authority'] },
+    zh: { biome: '河流 · 水利', t: '水利型河流文明', tagline: '一场洪水即是一部日历。', ex: '埃及、苏美尔、印度河、黄河、高棉',
+          str: ['可预测的剩余','天文学、灌溉工程','大型营建'],
+          ten: ['集中带来的脆弱','土壤盐化','祭司权威的集中'] } },
+  { color: '#3a8b6c',
+    en: { biome: 'Tropical · maritime', t: 'Tropical maritime polity', tagline: 'A shore is a network.', ex: 'Srivijaya, Polynesia, Swahili coast, Aceh',
+          str: ['Long-distance trade brokerage','Cosmopolitan port cities','Multilingual diplomacy'],
+          ten: ['Vulnerable to monopolizing outsiders','Piracy management costs','Resource extraction pressure'] },
+    zh: { biome: '热带 · 海洋', t: '热带海洋政体', tagline: '一片海岸即是一张网络。', ex: '室利佛逝、波利尼西亚、斯瓦希里海岸、亚齐',
+          str: ['远距离贸易经纪','世界主义的港口城市','多语外交'],
+          ten: ['易被垄断型外人侵蚀','治理海盗的成本','资源汲取压力'] } },
+  { color: '#d29c5b',
+    en: { biome: 'Arid · trade', t: 'Desert trade civilization', tagline: 'A caravan is a polity in motion.', ex: 'Sogdian, Saharan Tuareg, Nabataean, Arabian',
+          str: ['Long-haul brokerage','Sophisticated water engineering','Religious-legal networks across distance'],
+          ten: ['Demographic ceilings','Total dependency on trade flow','Susceptibility to route shifts'] },
+    zh: { biome: '干旱区 · 贸易', t: '沙漠贸易文明', tagline: '驼商即是行动中的政体。', ex: '粟特、撒哈拉图阿雷格、纳巴泰、阿拉伯',
+          str: ['长途经纪','精巧的水工程','跨距的宗教—法律网络'],
+          ten: ['人口上限','对贸易流的全面依赖','商路变迁带来的冲击'] } },
+  { color: '#bdb277',
+    en: { biome: 'Steppe · nomadic', t: 'Steppe nomadic confederation', tagline: 'Mobility is sovereignty.', ex: 'Scythian, Xiongnu, Turkic, Mongol, Cossack',
+          str: ['Cavalry-scale rapid mobilization','Inter-state diplomacy across thousands of km','Pastoral capital is mobile'],
+          ten: ['Hard to tax, hard to be taxed','Drought is catastrophic','Dependent on sedentary trade partners'] },
+    zh: { biome: '草原 · 游牧', t: '草原游牧联合', tagline: '流动即主权。', ex: '斯基泰、匈奴、突厥、蒙古、哥萨克',
+          str: ['可在骑兵尺度上迅速动员','跨数千公里的国际外交','畜牧资本可移动'],
+          ten: ['难征税，也难被税','干旱即是灾难','依赖定居的贸易伙伴'] } },
+  { color: '#a3a3a3',
+    en: { biome: 'Highland · vertical', t: 'Andean / highland vertical', tagline: 'Each thousand metres is a country.', ex: 'Inca, Tiwanaku, Tibetan, Ethiopian, Caucasus',
+          str: ['Vertical archipelago of microclimates','Freeze-dried storage (chuño etc.)','Reciprocal kin-based labor (mit\'a, naqshbandiya)'],
+          ten: ['Logistic load of long roads','Vulnerable to introduced disease','Hard to scale through plains'] },
+    zh: { biome: '高地 · 垂直', t: '安第斯 / 高原垂直型', tagline: '每千米都是一国。', ex: '印加、蒂瓦纳库、藏区、埃塞俄比亚、高加索',
+          str: ['微气候的「垂直群岛」','冷冻干燥储存（如丘诺）','以亲族为底的劳务互惠（米塔等）'],
+          ten: ['长道路的物流负担','对外来疾病脆弱','难以平原式扩张'] } },
+  { color: '#8d6c4f',
+    en: { biome: 'Forest · agroforestry', t: 'Forest agroforestry society', tagline: 'A garden is a forest, edited.', ex: 'Amazonian terra-preta peoples, Maya forest, Yoruba',
+          str: ['Polyculture, deep ecological knowledge','Resilient against single-crop shocks','Soil-engineering (terra preta)'],
+          ten: ['Often invisible to extractive states','Underestimated by outside chroniclers','Tropical disease load'] },
+    zh: { biome: '林地 · 林农复合', t: '林地林农社会', tagline: '一座园子，是被编辑过的森林。', ex: '亚马逊黑土族群、玛雅雨林、约鲁巴',
+          str: ['多种兼营、深厚的生态知识','对单一作物冲击有韧性','土壤工程（黑土）'],
+          ten: ['常对汲取型国家「隐形」','被外部史家低估','热带疾病负荷'] } }
+];
+
+/* Module 7: Continental axes */
+const AXES = [
+  { en: { tag: 'East–West axis', t: 'Eurasia',
+          body: 'Wide latitudinal band of similar climates. Wheat, horse, plough, paper, gunpowder, smallpox — and many others — spread laterally across thousands of kilometres because the climates they entered resembled the climates they left.',
+          bias: 'Faster diffusion of crops and livestock; more cumulative technology stacking; higher cross-society epidemic risk.' },
+    zh: { tag: '东西轴', t: '欧亚',
+          body: '横向跨越气候相似的纬度带。麦、马、犁、纸、火药、天花——等许许多多——能够在数千公里间侧向扩散，因为它们进入的气候与它们离开的气候相似。',
+          bias: '作物与牲畜扩散更快；技术累积更高；跨社会的流行病风险也更高。' } },
+  { en: { tag: 'North–South axis', t: 'Americas / Africa',
+          body: 'Continents stretched across multiple climate bands; crops domesticated in one zone often cannot be grown in the next. Diffusion runs across deserts, mountains, and rainforests at much higher cost.',
+          bias: 'Slower lateral diffusion; more independent technological invention per region; less inter-continental pathogen pre-exposure (devastating after 1492).' },
+    zh: { tag: '南北轴', t: '美洲 / 非洲',
+          body: '大陆横跨多种气候带；在一个带子里驯化的作物，往往无法在下一带子里生长。扩散要穿越沙漠、山脉与雨林，成本远高。',
+          bias: '侧向扩散较慢；每一区域的技术更倾向独立发明；跨大陆病原暴露更少——这在 1492 年后造成毁灭性后果。' } }
+];
+
+/* Module 8: Collapse episodes */
+const COLLAPSE = [
+  { en: { when: '~2200 BCE', t: '4.2 ka aridification',
+          body: 'A multi-decade aridification reduces summer monsoons across an arc from Egypt to the Indus. The Akkadian empire fragments; the Indus city-system reorganizes; Egyptian state power weakens.',
+          lesson: 'Climate did not "cause" collapse — but brittle, over-extended states made worse choices when their margins thinned.' },
+    zh: { when: '约 公元前 2200', t: '4.2 千年事件',
+          body: '一次跨越数十年的干旱化削弱了从埃及到印度河的夏季季风。阿卡德帝国碎裂；印度河城市系统重组；埃及国家权力衰弱。',
+          lesson: '气候并未「引发」崩溃——但脆弱、过度扩张的国家，在余地变薄时做出了更糟的选择。' } },
+  { en: { when: '~1200 BCE', t: 'Late Bronze Age collapse',
+          body: 'Drought, mass migrations, and the breakdown of palace-economy trade networks bring down a tightly-coupled system: Mycenaean, Hittite, Egyptian, Levantine elites all decline within decades.',
+          lesson: 'Hyper-coupled trade-and-elite systems amplify shocks; resilience often lives in the periphery, not the center.' },
+    zh: { when: '约 公元前 1200', t: '青铜时代晚期崩溃',
+          body: '干旱、人口大迁徙与宫廷经济贸易网络的瓦解，使一套紧密耦合的体系在数十年内同时衰落：迈锡尼、赫梯、埃及、黎凡特的精英们一同衰落。',
+          lesson: '高度耦合的贸易—精英系统会放大冲击；韧性常存在边缘，而非中心。' } },
+  { en: { when: '~800–900 CE', t: 'Classic Maya droughts',
+          body: 'A series of droughts hits the southern lowlands; many monumental city-centres are abandoned. But the Maya did not "disappear" — millions of Maya people live on, with reorganized communities and continuing cultural lineages.',
+          lesson: 'Collapse of monuments is not collapse of peoples. The historiographical mistake of the 19th century is itself part of the lesson.' },
+    zh: { when: '约 800–900', t: '古典玛雅旱期',
+          body: '一连串干旱袭击南部低地；许多纪念性城市中心被弃。但玛雅并未「消失」——数百万玛雅人继续生活，以重组后的社区与延续的文化谱系。',
+          lesson: '纪念碑的崩塌不等于人民的崩塌。19 世纪史学的这一误判，本身就是教训的一部分。' } },
+  { en: { when: '~1300–1850', t: 'Little Ice Age',
+          body: 'A multi-century cooling reorganises European harvests, freezes Baltic ports, devastates Norse Greenland, contributes to Ming-era stress, and reshapes the Atlantic fishery.',
+          lesson: 'Long-duration shifts test institutions; some adapt (Dutch dyke economies); some over-react (witch trials); some fragment (Ming).' },
+    zh: { when: '约 1300–1850', t: '小冰期',
+          body: '跨世纪冷期重塑欧洲收成、冻结波罗的海港口、摧毁北欧维京格陵兰、加剧明代压力、重塑大西洋渔业。',
+          lesson: '长期变迁考验制度——有的适应（荷兰的堤坝经济）；有的过激反应（猎巫审判）；有的碎裂（明）。' } },
+  { en: { when: '14th c.', t: 'Black Death',
+          body: 'Plague spreads along Eurasian trade networks already stressed by climate variability. One-third or more of Europe dies; labor scarcity rebalances feudal contracts; Mongol-era trade integration accelerates the disease itself.',
+          lesson: 'Connectivity is double-edged. The same routes that diffuse innovation diffuse pathogens; institutional repair after epidemics has shaped modern labor relations.' },
+    zh: { when: '14 世纪', t: '黑死病',
+          body: '鼠疫沿已被气候变异加压的欧亚贸易网络扩散。欧洲三分之一或更多人死亡；劳力稀缺重塑封建契约；蒙古时代的贸易一体化反而加速了疫病本身。',
+          lesson: '连通性是双刃。扩散创新的同一条路，也扩散病原；流行病后的制度修复，已塑造了现代的劳资关系。' } },
+  { en: { when: '~1450–1700', t: 'Atlantic disease shock',
+          body: 'Eurasian pathogens encounter populations without prior exposure across the Americas. Indigenous mortality of 50–90% over a century reshapes the demography of two continents — and is then politically rewritten as "wilderness."',
+          lesson: 'A "natural" event can be politically weaponised. The pathogens were biological; the doctrine of vacant land was a policy choice.' },
+    zh: { when: '约 1450–1700', t: '大西洋疾病冲击',
+          body: '欧亚病原与无既往暴露的美洲人口相遇。一百年内 50%–90% 的原住民死亡，重塑了两大洲的人口结构——而这后来被政治叙事改写为「荒野」。',
+          lesson: '一场「自然」事件可被政治武器化。病原是生物学；「空地」之说是政策选择。' } },
+  { en: { when: '1815', t: 'Tambora "Year Without a Summer"',
+          body: 'A single volcanic eruption injects sulfate into the stratosphere; global cooling, crop failure, food riots, and migration pulses follow across Europe, North America, and Asia.',
+          lesson: 'Even brief shocks reveal pre-existing fragilities. Modern food systems are fast; modern shock recovery is also fast — when institutions cooperate.' },
+    zh: { when: '1815', t: '坦博拉「无夏之年」',
+          body: '一次火山喷发把硫酸盐注入平流层；全球降温、作物歉收、粮食暴动、移民脉冲在欧、美、亚同时出现。',
+          lesson: '即使是短促冲击也会揭示既有脆弱。现代粮食系统迅速；现代冲击恢复也迅速——但前提是制度愿意合作。' } },
+  { en: { when: '21st c.', t: 'Anthropogenic warming (ongoing)',
+          body: 'For the first time, the climate driver is human industrial activity itself. Drought migration, sea-level rise, monsoon shift, and extreme-heat mortality already reshape policy across every continent.',
+          lesson: 'The earlier episodes are now legible to us. The interesting question is whether their lesson — institutional flexibility decides outcomes — is also legible.' },
+    zh: { when: '21 世纪', t: '人为变暖（进行中）',
+          body: '历史上第一次，气候驱动者是人类工业活动本身。干旱性移民、海平面上升、季风变迁与极端高温的死亡率，已在每一大洲改写政策。',
+          lesson: '早先的诸案例对我们今天清晰可读。有意思的问题是：它们的教训——「制度的灵活性决定结果」——是否同样清晰可读。' } }
+];
+
+/* Module 9: Modern decoupling */
+const DECOUPLE = [
+  { en: { num: '01', t: 'Industrial energy', body: 'Coal, oil, gas, then renewables released human work from biotic limits. Cities of ten million become possible above 35 °C summers.', cav: 'The decoupling itself drives the next climate shock.' },
+    zh: { num: '01', t: '工业能源', body: '煤、油、气、再到可再生能源，把人类劳作从生物量上限中解放。摄氏 35 度以上的夏天里，千万人口的城市成为可能。', cav: '这一「解耦」本身正在推动下一轮气候冲击。' } },
+  { en: { num: '02', t: 'Long-distance transport', body: 'Refrigerated container ships and global rail decouple food supply from local growing season. New Zealand summer fruit on a Stockholm winter table.', cav: 'Supply-chain fragility appears at scale; one strait can starve a continent.' },
+    zh: { num: '02', t: '远距离运输', body: '冷藏集装箱船与全球铁路把食物供应从本地生长季中解耦。斯德哥尔摩的冬桌上有新西兰的夏果。', cav: '供应链脆弱性在大规模上显现；一道海峡能让一片大陆挨饿。' } },
+  { en: { num: '03', t: 'Antibiotics & vaccines', body: 'Public-health breakthroughs reduce infectious mortality across every climate band, especially the tropics. The disease budget is, in part, rewritten.', cav: 'Antimicrobial resistance is rebuilding the constraint; pandemic preparedness varies wildly.' },
+    zh: { num: '03', t: '抗生素与疫苗', body: '公共卫生突破在每条气候带上都降低了传染性死亡率，热带尤甚。「疾病预算」被部分地改写了。', cav: '抗微生物耐药性正在重建该约束；各地的大流行准备程度差异极大。' } },
+  { en: { num: '04', t: 'Air conditioning', body: 'Made the equatorial city office tower possible. Reorders the gradient of where global capital wants to sit.', cav: 'Concentrates electricity demand; energy-poverty households remain very exposed to heatwaves.' },
+    zh: { num: '04', t: '空调', body: '让赤道城市的写字楼成为可能。重排全球资本愿意落座的位置梯度。', cav: '把电力需求集中起来；能源贫困户在热浪中仍极易受害。' } },
+  { en: { num: '05', t: 'Information networks', body: 'Real-time pricing, weather, disease, and migration data flatten the latency of climate response. Drought signals reach ministries within days, not seasons.', cav: 'Data quality is uneven; surveillance can replace adaptation; misinformation can paralyse response.' },
+    zh: { num: '05', t: '信息网络', body: '实时的价格、天气、疾病、迁徙数据，把气候响应的延迟拉平。干旱信号在数日内即抵达部委，而非数季。', cav: '数据质量参差；监控可能取代适应；错误信息可能瘫痪响应。' } }
+];
+
+/* Module 10: Guardrails */
+const REJECT = {
+  en: [
+    'Racial-superiority readings of climate (the 19th-century "cold makes a stronger people" tradition).',
+    'Civilizational ranking by temperature, latitude, or skin colour.',
+    'Single-cause determinism — climate as the sufficient explanation for any historical outcome.',
+    'Use of "tropical" as moral shorthand for cultural inferiority.',
+    'Reading geography as destiny, in either an imperial or a defeatist register.',
+    'Reading absence-of-monumental-architecture as absence-of-civilization.'
+  ],
+  zh: [
+    '种族优越论式的气候解读（19 世纪「寒冷造就更强人民」之说）。',
+    '以温度、纬度、肤色为坐标对文明排名。',
+    '单因决定论——把气候视为任何历史结果的「充分解释」。',
+    '把「热带」当作文化低劣的道德速记。',
+    '在帝国式或失败主义式的话语下，把地理读作命运。',
+    '把「无纪念性建筑」读作「无文明」。'
+  ]
+};
+const AFFIRM = {
+  en: [
+    'Climate as one constraint among many; politics, choice, and contingency carry equal weight.',
+    'Multiple development paths are possible from the same ecology.',
+    'Adaptation, not hierarchy, as the descriptor for difference.',
+    'Indigenous, oral, and non-monumental knowledge as primary historical evidence.',
+    'Plurality of timescales — short shock, long pressure, very long ecological drift — held together.',
+    'Honest acknowledgment that this material has been misused, and care to avoid repeating it.'
+  ],
+  zh: [
+    '气候只是众多约束之一；政治、选择与偶然性同等重要。',
+    '同一种生态可走出多种发展路径。',
+    '用「适应」而不是「等级」来描述差异。',
+    '把原住民的、口传的、非纪念碑的知识视为首要历史证据。',
+    '把短促冲击、长期压力、极长生态漂移这三种时间尺度并置。',
+    '诚实地承认这些材料曾被滥用，并以此为戒。'
+  ]
+};
+const SCHOOLS = [
+  { en: { t: 'Environmental geography', b: 'From Ratzel and Vidal to Diamond — useful for naming constraints, criticised when it slides toward determinism.' },
+    zh: { t: '环境地理学派', b: '从拉采尔、维达尔到戴蒙——擅长命名约束；当它滑向决定论时，常被批评。' } },
+  { en: { t: 'Historical materialism', b: 'Marx, Wittfogel, and successors — productive on labor regimes and class formation, less so on culture and contingency.' },
+    zh: { t: '历史唯物主义', b: '马克思、魏特夫及其后继——擅论劳动制度与阶级形成，对文化与偶然性较少着墨。' } },
+  { en: { t: 'World-systems theory', b: 'Wallerstein, Frank — useful for global trade and core-periphery dynamics; under-weights non-economic forces.' },
+    zh: { t: '世界体系论', b: '沃勒斯坦、弗兰克——擅论全球贸易与中心—边缘；对非经济力量权重不足。' } },
+  { en: { t: 'Anthropological complexity', b: 'Wengrow & Graeber, Mann, Scott — recovers plural development paths and stateless complexity.' },
+    zh: { t: '人类学复杂性派', b: '温格罗与格雷伯、曼、斯科特——重新发掘多元发展路径与无国家的复杂性。' } },
+  { en: { t: 'Climate-history synthesis', b: 'Parker, Brooke, Degroot — careful pairing of paleoclimate with archival history; insists on contingency.' },
+    zh: { t: '气候—历史综合派', b: '帕克、布鲁克、德格鲁特——把古气候与档案史认真配对；坚持偶然性。' } },
+  { en: { t: 'Ecological economics', b: 'Daly, Costanza, Raworth — extends the ecological frame into modern policy thought.' },
+    zh: { t: '生态经济学', b: '戴利、科斯坦扎、罗沃斯——把生态视野延伸进现代政策思考。' } }
+];
+
+/* Glossary */
+const GLOSSARY = [
+  { en: { t: 'Net Primary Productivity (NPP)', d: 'The rate at which an ecosystem stores energy in plant tissue — the calorie ceiling for everything that follows.' },
+    zh: { t: '净初级生产力（NPP）', d: '生态系统在植物体内储存能量的速率——其后一切的热量上限。' } },
+  { en: { t: 'Carrying capacity', d: 'The number of organisms (or people) a given environment can sustain over time without degradation.' },
+    zh: { t: '承载力', d: '给定环境在不退化的前提下、能在时间上持续承载的生物（或人）数量。' } },
+  { en: { t: 'Hydraulic civilization', d: 'A polity whose surplus depends on coordinated large-scale irrigation; coined by Wittfogel and contested ever since.' },
+    zh: { t: '水利型文明', d: '其剩余依赖于大规模协调灌溉的政体；魏特夫造词，其后争论不止。' } },
+  { en: { t: 'Vertical archipelago', d: 'A pattern in which a single people farms a stack of microclimates within walking distance, characteristic of Andean polities.' },
+    zh: { t: '垂直群岛', d: '同一族群在步行距离内耕作多种微气候的格局，安第斯政体的典型特征。' } },
+  { en: { t: 'Domesticable species', d: 'A wild animal or plant amenable to human management — far rarer in the wild than non-domesticables.' },
+    zh: { t: '可驯化物种', d: '可由人管理的野生动植物——在自然界中远少于不可驯化者。' } },
+  { en: { t: 'Disease pool', d: 'The set of pathogens circulating in a connected population; epidemiological "exchange" between pools can be catastrophic.' },
+    zh: { t: '疾病池', d: '一个相互连通人群内循环的病原集合；不同池之间的「交换」可能是灾难性的。' } },
+  { en: { t: 'Subsistence security', d: 'How reliably people can eat year on year; the relevant unit, not just total caloric output.' },
+    zh: { t: '生计安全', d: '人们「年年都能吃上饭」的可靠性——相关单位，并非只看总热量。' } },
+  { en: { t: 'Path dependence', d: 'When earlier choices narrow what is feasible later; institutions tend to reproduce the conditions that birthed them.' },
+    zh: { t: '路径依赖', d: '更早的选择会缩窄日后可行的选项；制度倾向于再生其诞生时的条件。' } },
+  { en: { t: 'Resilience vs robustness', d: 'Robustness = withstand shocks unchanged; resilience = absorb, reorganise, and continue. They are different design choices.' },
+    zh: { t: '稳健 vs 韧性', d: '稳健 = 不变地承受冲击；韧性 = 吸收、重组、并继续。两者是不同的设计选择。' } },
+  { en: { t: 'Columbian exchange', d: 'The post-1492 exchange of plants, animals, diseases, and ideas between Afro-Eurasia and the Americas; reshaped both halves.' },
+    zh: { t: '哥伦布交换', d: '1492 年后非欧亚与美洲之间植物、动物、疾病、思想的交换，重塑了两半球。' } },
+  { en: { t: 'Anthropocene', d: 'A proposed geological epoch in which human activity is the dominant influence on climate and environment.' },
+    zh: { t: '人类世', d: '一个被提议的地质纪元，其中人类活动主导着气候与环境。' } },
+  { en: { t: 'Adaptive radiation', d: 'In evolution, a single lineage diversifying to fill many niches; useful as an analogy for civilizational diversity.' },
+    zh: { t: '适应辐射', d: '演化中单一谱系分化以占据多种生态位；可作为文明多样性的类比。' } }
+];
+
+/* FAQ */
+const FAQS = [
+  { en: { q: 'Is this just Jared Diamond\'s thesis?',
+          a: 'No. We use parts of the geographic-axis and domesticable-species literature, but we read it alongside major critiques — Charles Mann\'s 1491 and 1493, Wengrow and Graeber\'s The Dawn of Everything, James Scott\'s Against the Grain — and we explicitly refuse the deterministic conclusions sometimes drawn from that material.' },
+    zh: { q: '这是不是戴蒙德的那一套？',
+          a: '不是。我们用了地理轴向与可驯化物种文献的一部分，但与主要批评——曼的《1491》《1493》、温格罗与格雷伯的《万物之始》、斯科特的《反谷》——并读，并明确拒绝从这类材料中有时引出的决定论结论。' } },
+  { en: { q: 'Doesn\'t this risk excusing colonialism?',
+          a: 'It would, if it were read as ranking. The whole point of the guardrails section is that climate provides constraint, not hierarchy. Colonial policy was a political choice, not an environmental verdict.' },
+    zh: { q: '这是否有为殖民主义开脱的风险？',
+          a: '如果读作排名，那就有这个风险。「护栏」这一节的全部意义在于：气候给出的是约束，而不是等级。殖民政策是一种政治选择，而不是环境的判决。' } },
+  { en: { q: 'Why include disease environments at all?',
+          a: 'Because they shape settlement, labor, and politics in ways that are hard to see when ignored. The mistake to avoid is using "tropical disease" as a moral verdict; the mistake equally to avoid is pretending the pathogens do not exist.' },
+    zh: { q: '为何要纳入疾病环境？',
+          a: '因为它们塑造了定居、劳动与政治，被忽略时这些影响很难看见。要避免的错误是把「热带病」当道德判决；同样要避免的错误是假装病原不存在。' } },
+  { en: { q: 'How does language switching work?',
+          a: 'All visible text is stored in two parallel dictionaries — English and Chinese — and re-rendered when you press EN or 中文. No reload, no server call, no external translation API.' },
+    zh: { q: '语言切换是怎么实现的？',
+          a: '所有可见文本都存放在两份并行字典里——英文与中文——按下 EN 或「中文」时即时重渲染。无需刷新、无需服务器、不调用任何外部翻译 API。' } },
+  { en: { q: 'What is the "AI layer" — does this site call an LLM?',
+          a: 'No remote AI is called. The "modeler" is a small local rule-based synthesis: it pattern-matches your six selections against an internal table and writes a paragraph. It runs entirely in your browser. We mention this because the prompt brief asked for an "AI layer," and we wanted to be precise about what that is and is not.' },
+    zh: { q: 'AI 层是什么——这个网站会调用 LLM 吗？',
+          a: '不调用任何远端 AI。「建模器」是一个本地、基于规则的小型合成器：它把你的六个选择与一张内部表格做模式匹配，然后写出一段话。完全在你的浏览器中运行。我们如实写明这一点。' } },
+  { en: { q: 'Why no maps with country borders?',
+          a: 'Because the unit of analysis is biome and ecological structure, not nation-state. Country borders are a recent and politically contested layer that often actively obscures the climatic and ecological logic this atlas is trying to make visible.' },
+    zh: { q: '为何不画国界地图？',
+          a: '因为分析单元是生物群落与生态结构，而不是民族国家。国界是相对晚近、且政治上有争议的一层，常常恰好遮蔽本图谱试图揭示的气候与生态逻辑。' } },
+  { en: { q: 'How can teachers use this?',
+          a: 'As a paired text alongside any textbook chapter on early civilizations, on climate change, or on comparative history. The guardrails and FAQ are intentionally framed for class debate.' },
+    zh: { q: '教师如何使用？',
+          a: '可以与任何关于早期文明、气候变化或比较史的教材章节配对使用。「护栏」与「问答」两节是有意为课堂辩论而写的。' } },
+  { en: { q: 'What sources stand behind the numbers in the climate-zone cards?',
+          a: 'They are illustrative, broadly consistent ranges drawn from standard physical geography and biogeography references. They are intended to convey orders of magnitude, not precise modern measurements; the deeper readings should be done in primary literature.' },
+    zh: { q: '气候带卡片里的数字根据何在？',
+          a: '它们是示意性的、与标准自然地理与生物地理参考大致一致的范围。意图传达数量级，而非精确现代测量；深入读法应回到一手文献。' } },
+  { en: { q: 'Are user actions tracked?',
+          a: 'Only an aggregate visit count goes to a tiny analytics endpoint shared across the Psyverse portfolio. No personal data, no cookies for identification, no per-user fingerprinting. The modeler\'s inputs and outputs never leave your device.' },
+    zh: { q: '用户行为会被追踪吗？',
+          a: '仅有一项聚合访问量发往 Psyverse 共享的小型分析端点。无个人数据、无识别用 cookie、无逐用户指纹。建模器的输入与输出绝不会离开你的设备。' } },
+  { en: { q: 'Why is the page also offered in light mode?',
+          a: 'Because dark mode is striking but the atlas-style content reads more easily in long sittings against warm paper tones. Both themes try to honour the same material.' },
+    zh: { q: '为何也提供浅色主题？',
+          a: '因为深色主题视觉冲击力强，但图谱式长读在暖纸色下更易持续阅读。两套主题都希望以平等的尊重对待同一份材料。' } }
+];
+
+/* Modeler dimensions and rule-based synthesis */
+const DIMENSIONS = [
+  { id: 'climate', en: 'Climate band', zh: '气候带',
+    options: [
+      { id: 'cold', en: 'Cold (boreal)', zh: '寒冷（寒带）' },
+      { id: 'temperate', en: 'Temperate', zh: '温带' },
+      { id: 'mediterranean', en: 'Mediterranean', zh: '地中海型' },
+      { id: 'arid', en: 'Arid', zh: '干旱' },
+      { id: 'tropical', en: 'Tropical wet', zh: '热带湿润' },
+      { id: 'highland', en: 'Highland', zh: '高地' }
+    ] },
+  { id: 'ecology', en: 'Ecological productivity', zh: '生态生产力',
+    options: [
+      { id: 'low', en: 'Low', zh: '低' },
+      { id: 'medium', en: 'Medium', zh: '中' },
+      { id: 'high', en: 'High', zh: '高' }
+    ] },
+  { id: 'geography', en: 'Geography', zh: '地理',
+    options: [
+      { id: 'river', en: 'Major river', zh: '大河' },
+      { id: 'coast', en: 'Coastal', zh: '海岸' },
+      { id: 'mountain', en: 'Mountain', zh: '山地' },
+      { id: 'grassland', en: 'Grassland', zh: '草原' },
+      { id: 'forest', en: 'Forest', zh: '林地' },
+      { id: 'island', en: 'Island', zh: '岛屿' }
+    ] },
+  { id: 'disease', en: 'Disease environment', zh: '疾病环境',
+    options: [
+      { id: 'low', en: 'Low burden', zh: '低负荷' },
+      { id: 'mid', en: 'Moderate', zh: '中度' },
+      { id: 'high', en: 'High burden', zh: '高负荷' }
+    ] },
+  { id: 'energy', en: 'Energy access', zh: '能源可及',
+    options: [
+      { id: 'biotic', en: 'Biotic only (pre-industrial)', zh: '仅生物量（前工业）' },
+      { id: 'mixed', en: 'Mixed (water/wind/wood)', zh: '混合（水风木）' },
+      { id: 'industrial', en: 'Industrial / fossil', zh: '工业 / 化石' },
+      { id: 'modern-renew', en: 'Modern renewable', zh: '现代可再生' }
+    ] },
+  { id: 'coord', en: 'Social coordination', zh: '社会协调',
+    options: [
+      { id: 'kin', en: 'Kin / band', zh: '亲族 / 部族' },
+      { id: 'village', en: 'Village federation', zh: '村落联合' },
+      { id: 'city', en: 'City-state', zh: '城邦' },
+      { id: 'imperial', en: 'Imperial bureaucracy', zh: '帝国官僚' },
+      { id: 'modern-state', en: 'Modern state', zh: '现代国家' }
+    ] }
+];
+
+/* Rule-based synthesis — given six selections, write a paragraph */
+function synthesize(sel, lang) {
+  if (!sel.climate || !sel.ecology || !sel.geography || !sel.disease || !sel.energy || !sel.coord) {
+    return null;
+  }
+  // Compose archetype line
+  const climateText = {
+    en: { cold: 'cold', temperate: 'temperate', mediterranean: 'Mediterranean', arid: 'arid', tropical: 'tropical', highland: 'highland' },
+    zh: { cold: '寒冷', temperate: '温带', mediterranean: '地中海型', arid: '干旱', tropical: '热带', highland: '高地' }
+  }[lang][sel.climate];
+  const geoText = {
+    en: { river: 'major-river', coast: 'coastal', mountain: 'mountainous', grassland: 'grassland', forest: 'forested', island: 'island' },
+    zh: { river: '大河', coast: '海岸', mountain: '山地', grassland: '草原', forest: '林地', island: '岛屿' }
+  }[lang][sel.geography];
+  const coordText = {
+    en: { kin: 'kin-based', village: 'village-federated', city: 'city-state', imperial: 'imperial', 'modern-state': 'modern-state' },
+    zh: { kin: '亲族式', village: '村落联合式', city: '城邦', imperial: '帝国式', 'modern-state': '现代国家式' }
+  }[lang][sel.coord];
+
+  const archeLine = lang === 'en'
+    ? `A ${climateText}, ${geoText} society organised at ${coordText} scale.`
+    : `一种${climateText}、${geoText}的社会，以${coordText}尺度组织。`;
+
+  // Pressures
+  const pressures = [];
+  // climate-driven
+  if (sel.climate === 'cold') pressures.push(lang === 'en'
+    ? 'Long winters demand storage, communal coordination, and high-trust institutions around shared cellars and fuel supplies.'
+    : '漫长冬季要求储存、集体协调，以及围绕共仓与燃料供给的高信任制度。');
+  if (sel.climate === 'arid') pressures.push(lang === 'en'
+    ? 'Pulse rainfall makes water rights central; political authority often co-evolves with irrigation arbitration or with caravan brokerage.'
+    : '脉冲降雨让水权成为政治核心；政治权威往往与灌溉仲裁或商队经纪共同演化。');
+  if (sel.climate === 'tropical') pressures.push(lang === 'en'
+    ? 'Year-round growing season weakens the storage-and-empire logic; agroforestry and river-corridor networks often replace centralized granaries.'
+    : '终年生长季削弱「储粮—帝国」逻辑；林农复合与沿河走廊网络常取代中央仓廪。');
+  if (sel.climate === 'mediterranean') pressures.push(lang === 'en'
+    ? 'A wet-winter / dry-summer rhythm rewards cereal+olive+vine polyculture and small-scale coastal trade.'
+    : '冬湿夏干的节律奖励「谷+油橄榄+葡萄」式多种兼营，以及小规模海岸贸易。');
+  if (sel.climate === 'highland') pressures.push(lang === 'en'
+    ? 'Vertical microclimates allow a single community to farm several biomes within walking distance.'
+    : '垂直微气候让同一社群可在步行距离内耕作多个生物群落。');
+  if (sel.climate === 'temperate') pressures.push(lang === 'en'
+    ? 'Reliable seasons and deep soils support polyculture, mixed farming, and dense literate town networks — though never automatically.'
+    : '稳定季节与深厚土壤支撑多种兼营、混合农业与稠密的识字小镇网络——但绝非自动如此。');
+
+  // ecology
+  if (sel.ecology === 'low') pressures.push(lang === 'en'
+    ? 'Low ecological productivity caps population density; mobility, reciprocity, and trade often substitute for accumulation.'
+    : '低生态生产力封顶人口密度；流动、互惠与贸易常替代积累。');
+  if (sel.ecology === 'high') pressures.push(lang === 'en'
+    ? 'High productivity opens room for population density and surplus, but does not, on its own, dictate hierarchy.'
+    : '高生产力为人口密度与剩余打开空间，但其本身并不裁定等级。');
+  // geography
+  const geoTexts = {
+    river: { en: 'A major river lowers transport costs and concentrates surplus around its banks — a recurring substrate for, but not a guarantee of, hydraulic states.',
+             zh: '大河降低运输成本、把剩余集中在两岸——常成为水利型国家的基底，但并非保证。' },
+    coast: { en: 'A coastline opens trade and disease networks at once; cosmopolitan ports often co-exist with hinterland anxiety about outside influence.',
+             zh: '海岸同时打开贸易与疾病网络；世界主义港口常与腹地对外来影响的焦虑并存。' },
+    mountain: { en: 'Mountains raise the cost of empire and lower the cost of refuge; minority cultures and microclimates persist longer.',
+                zh: '高山抬高帝国的成本、降低避难的成本；少数群体文化与微气候持续更久。' },
+    grassland: { en: 'Grasslands turn horse and wheel into political technology; rapid mobilization and equally rapid dissolution are both possible.',
+                 zh: '草原把马与轮变成政治技术；迅速动员与同样迅速的解散都可能。' },
+    forest: { en: 'Forests reward dispersed agroforestry and slow contact with neighbours; underestimation by outside observers is the recurring historiographical problem.',
+              zh: '林地奖励分散的林农复合，与邻人接触缓慢；被外部观察者低估，是反复出现的史学问题。' },
+    island: { en: 'Islands create durable maritime competence with restricted ecological and disease pools — a pattern of vulnerability and creativity at once.',
+              zh: '岛屿造就持久的航海能力，但生态与疾病池受限——同时是一种脆弱与创造的格局。' }
+  };
+  pressures.push(geoTexts[sel.geography][lang]);
+  // disease
+  if (sel.disease === 'high') pressures.push(lang === 'en'
+    ? 'A heavy pathogen load disperses settlement at smaller patch sizes; herbal pharmacopoeia, ritual medicine, and child-acquired immunity all become labor-political assets.'
+    : '高病原负荷使定居以较小斑块分散；草药、仪式医学与童年获得的免疫力都成为劳动—政治资产。');
+  if (sel.disease === 'low') pressures.push(lang === 'en'
+    ? 'A low pathogen baseline makes dense urbanization easier — and makes the population vulnerable when imported epidemics arrive.'
+    : '低病原基线让稠密城市化更容易——也使人口在外来疫病到来时更脆弱。');
+  // energy
+  if (sel.energy === 'biotic') pressures.push(lang === 'en'
+    ? 'Pre-industrial energy ties the political ceiling to the calorie ceiling; long winters or thin soils impose hard caps on state size.'
+    : '前工业能源把政治上限锁在热量上限；漫长冬季或薄土对国家规模设硬性顶。');
+  if (sel.energy === 'industrial') pressures.push(lang === 'en'
+    ? 'Industrial energy buys distance from the local biome — at the cost of contributing to the next planetary climate shock.'
+    : '工业能源以「贡献下一轮行星气候冲击」为代价，买下与本地生物群落的距离。');
+  if (sel.energy === 'modern-renew') pressures.push(lang === 'en'
+    ? 'Modern renewables can decouple human work from biotic limits without re-borrowing from the atmosphere — but require deep grids and new materials supply chains.'
+    : '现代可再生能源可以在不再向大气透支的前提下，把人类劳作从生物量上限中解耦——但要求深度电网与新型材料供应链。');
+  // coord
+  if (sel.coord === 'kin') pressures.push(lang === 'en'
+    ? 'Kin-based coordination is durable, low-overhead, and (against the older textbook habit) fully capable of complexity, ritual, and long-distance exchange.'
+    : '亲族式协调持久、运行成本低；并且——与旧教科书习惯相反——完全有能力承载复杂、仪式与长距离交换。');
+  if (sel.coord === 'imperial') pressures.push(lang === 'en'
+    ? 'Imperial bureaucracy concentrates surplus, codifies law, and accelerates infrastructure — and equally concentrates the consequences of climate brittleness.'
+    : '帝国官僚集中剩余、整编律例、加速基础设施——也同样把气候脆弱性的后果集中起来。');
+  if (sel.coord === 'modern-state') pressures.push(lang === 'en'
+    ? 'A modern state has unprecedented monitoring, redistribution, and disaster-response capacity. Whether it uses them adaptively is a political question, not an environmental one.'
+    : '现代国家拥有空前的监测、再分配与灾害响应能力。它是否以适应性方式使用这些能力，是政治问题，而非环境问题。');
+
+  // Echoes — pull two recurring examples from the archetype data, climate-aware
+  const echoMap = {
+    en: {
+      cold: ['Boreal forager-storer cultures', 'Northern European medieval village systems', 'Sub-arctic communal granaries'],
+      temperate: ['Han-era polycultural villages', 'Joseon Korean countryside', 'Frankish manorial systems', 'Northeastern North American mixed-farm towns'],
+      mediterranean: ['Greek and Phoenician city-states', 'Roman olive-and-grain coast', 'Andalusi al-Andalus, coastal Chile'],
+      arid: ['Sogdian Silk Road brokers', 'Saharan Tuareg', 'Nabataean Petra', 'Arabian caravan polities'],
+      tropical: ['Amazonian terra-preta peoples', 'Maya forest cities', 'Khmer Angkor', 'Yoruba forest states'],
+      highland: ['Inca and Tiwanaku', 'Tibetan plateau', 'Ethiopian highland kingdoms', 'Caucasian valley federations']
+    },
+    zh: {
+      cold: ['寒带采—存文化', '中世纪北欧村落系统', '亚北极的公共谷仓'],
+      temperate: ['汉代多种兼营村落', '朝鲜乡野', '法兰克庄园系统', '北美东北部的混合农场镇'],
+      mediterranean: ['希腊与腓尼基城邦', '罗马「橄榄—谷物」海岸', '安达卢西、智利沿海'],
+      arid: ['粟特商队经纪', '撒哈拉图阿雷格', '纳巴泰佩特拉', '阿拉伯驼商政体'],
+      tropical: ['亚马逊黑土族群', '玛雅雨林城市', '高棉吴哥', '约鲁巴林地诸国'],
+      highland: ['印加与蒂瓦纳库', '青藏高原', '埃塞俄比亚高地王国', '高加索山谷联合']
+    }
+  };
+  const echoes = echoMap[lang][sel.climate] || [];
+
+  return {
+    arche: archeLine,
+    summary: pressures.join(' '),
+    echoes
+  };
+}
+
+/* ============================================================
+   STATE & RENDERING
+   ============================================================ */
+let lang = 'en';
+let theme = 'dark';
+const modelerSel = {};
+
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+const t = k => (I18N[lang][k] !== undefined ? I18N[lang][k] : I18N.en[k] || k);
+
+function renderStaticI18n() {
+  document.documentElement.lang = lang === 'zh' ? 'zh' : 'en';
+  $$('[data-i18n]').forEach(el => { el.innerHTML = t(el.dataset.i18n); });
+  $$('[data-i18n-html]').forEach(el => { el.innerHTML = t(el.dataset.i18nHtml || el.getAttribute('data-i18n-html')); });
+}
+
+function renderZones() {
+  const grid = $('#zoneGrid'); grid.innerHTML = '';
+  ZONES.forEach(z => {
+    const d = z[lang];
+    const card = document.createElement('article');
+    card.className = 'zone-card';
+    card.style.setProperty('--zc', z.color);
+    card.setAttribute('tabindex', '0');
+    card.setAttribute('role', 'button');
+    card.innerHTML = `
+      <h3>${d.t}</h3>
+      <div class="latlon">${z.latlon}</div>
+      <p class="desc">${d.desc}</p>
+      <div class="zone-stats">
+        <div class="zone-stat"><span class="lbl">${t('zone.season')}</span><span class="val">${d.season}</span></div>
+        <div class="zone-stat"><span class="lbl">${t('zone.rain')}</span><span class="val">${d.rain}</span></div>
+        <div class="zone-stat"><span class="lbl">${t('zone.temp')}</span><span class="val">${d.temp}</span></div>
+        <div class="zone-stat"><span class="lbl">${t('zone.npp')}</span><span class="val">${d.npp}/100</span><div class="zone-bar"><span style="width:${d.npp}%"></span></div></div>
+      </div>
+      <div class="zone-detail">
+        <h4>${t('zone.afford')}</h4>
+        <ul>${d.aff.map(x => `<li>${x}</li>`).join('')}</ul>
+        <h4>${t('zone.cost')}</h4>
+        <ul>${d.cost.map(x => `<li>${x}</li>`).join('')}</ul>
+        <h4>${t('zone.examples')}</h4>
+        <ul>${d.ex.map(x => `<li>${x}</li>`).join('')}</ul>
+      </div>
+    `;
+    const toggle = () => card.classList.toggle('expanded');
+    card.addEventListener('click', toggle);
+    card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
+    grid.appendChild(card);
+  });
+}
+
+function renderPressure() {
+  const grid = $('#pressureGrid'); grid.innerHTML = '';
+  PRESSURE.forEach(p => {
+    const d = p[lang];
+    const card = document.createElement('article');
+    card.className = 'pressure-card';
+    card.innerHTML = `
+      <div class="icon-strip">${p.monthsColor.map(c => `<span class="month" style="background:${c}"></span>`).join('')}</div>
+      <div class="strain">${t('season.label')} · ${p.strain}</div>
+      <h3>${d.t}</h3>
+      <p class="body">${d.body}</p>
+      <div class="out"><strong>${t('season.outcomes')}:</strong> ${d.out}</div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function renderDisease() {
+  const grid = $('#diseaseGrid'); grid.innerHTML = '';
+  DISEASE.forEach(d2 => {
+    const d = d2[lang];
+    // 10 cells, fill to burden/10
+    const filled = Math.round(d2.burden / 10);
+    const cells = Array.from({length:10}, (_,i) => {
+      const w = i < filled ? 80 : 8;
+      return `<div class="heat-cell" style="--w:${w}"></div>`;
+    }).join('');
+    const card = document.createElement('article');
+    card.className = 'disease-card';
+    card.innerHTML = `
+      <h3>${d.t}</h3>
+      <div class="heat">${cells}</div>
+      <div class="heat-label"><span>${t('disease.burden')} · ${d2.burden}/100</span><span>0 — 100</span></div>
+      <p>${d.body}</p>
+      <p class="impl"><strong>${t('disease.implication')}:</strong> ${d.impl}</p>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function renderCrops() {
+  const grid = $('#cropGrid'); grid.innerHTML = '';
+  CROPS.forEach(c => {
+    const d = c[lang];
+    const meter = (lbl, v) => `
+      <div class="meter-row">
+        <span class="lbl">${lbl}</span>
+        <span class="bar"><i style="width:${v}%"></i></span>
+        <span class="val">${v}</span>
+      </div>`;
+    const card = document.createElement('article');
+    card.className = 'crop-card';
+    card.innerHTML = `
+      <div class="glyph">${c.glyph}</div>
+      <h3>${d.t}</h3>
+      <div class="meters">
+        ${meter(t('crop.water'), d.water)}
+        ${meter(t('crop.labor'), d.labor)}
+        ${meter(t('crop.calorie'), d.cal)}
+        ${meter(t('crop.season'), d.season)}
+      </div>
+      <p class="org"><strong>${t('crop.org')}:</strong> ${d.org}</p>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function renderGeo() {
+  const grid = $('#geoGrid'); grid.innerHTML = '';
+  GEO.forEach(g => {
+    const d = g[lang];
+    const card = document.createElement('article');
+    card.className = 'geo-card';
+    card.innerHTML = `
+      <h3>${d.t}</h3>
+      <div class="pair">
+        <div><h4>${t('geo.connects')}</h4><p>${d.conn}</p></div>
+        <div><h4>${t('geo.divides')}</h4><p>${d.div}</p></div>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function renderArche() {
+  const grid = $('#archeGrid'); grid.innerHTML = '';
+  ARCHETYPES.forEach(a => {
+    const d = a[lang];
+    const card = document.createElement('article');
+    card.className = 'arche-card';
+    card.style.setProperty('--ac', a.color);
+    card.innerHTML = `
+      <div class="biome">${d.biome}</div>
+      <h3>${d.t}</h3>
+      <p class="tagline">${d.tagline}</p>
+      <div class="ex">${t('arche.examples')}: ${d.ex}</div>
+      <h4 style="margin-top:8px;">${t('arche.strengths')}</h4>
+      <ul>${d.str.map(x => `<li>${x}</li>`).join('')}</ul>
+      <h4 style="margin-top:8px;">${t('arche.tensions')}</h4>
+      <ul>${d.ten.map(x => `<li>${x}</li>`).join('')}</ul>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function renderAxes() {
+  const grid = $('#axesGrid'); grid.innerHTML = '';
+  // First card: East-West Eurasia visualization
+  const a1 = AXES[0][lang];
+  const c1 = document.createElement('article');
+  c1.className = 'axis-card';
+  c1.innerHTML = `
+    <div class="axis-tag">${a1.tag}</div>
+    <h3>${a1.t}</h3>
+    <svg viewBox="0 0 220 130">
+      <defs><linearGradient id="ew" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a8b6c"/><stop offset="0.5" stop-color="#cca74d"/><stop offset="1" stop-color="#6ea0c4"/></linearGradient></defs>
+      <ellipse cx="110" cy="65" rx="90" ry="20" fill="url(#ew)" opacity="0.55"/>
+      <line x1="20" y1="65" x2="200" y2="65" stroke="#ddb670" stroke-width="0.6" stroke-dasharray="2 2"/>
+      <text x="22" y="55" font-size="9" fill="#ddb670" font-family="IBM Plex Mono">W</text>
+      <text x="195" y="55" font-size="9" fill="#ddb670" font-family="IBM Plex Mono">E</text>
+      <path d="M40 65 Q110 50 180 65" stroke="#ddb670" stroke-width="0.7" fill="none"/>
+      <circle cx="40" cy="65" r="2.5" fill="#ddb670"/><circle cx="80" cy="65" r="2.5" fill="#ddb670"/><circle cx="120" cy="65" r="2.5" fill="#ddb670"/><circle cx="160" cy="65" r="2.5" fill="#ddb670"/>
+    </svg>
+    <p>${a1.body}</p>
+    <p style="margin-top:10px;"><strong style="color:var(--gold);">${t('axes.bias')}:</strong> ${a1.bias}</p>
+  `;
+  grid.appendChild(c1);
+  // Second card: N-S Americas
+  const a2 = AXES[1][lang];
+  const c2 = document.createElement('article');
+  c2.className = 'axis-card';
+  c2.innerHTML = `
+    <div class="axis-tag">${a2.tag}</div>
+    <h3>${a2.t}</h3>
+    <svg viewBox="0 0 220 130">
+      <defs><linearGradient id="ns" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6ea0c4"/><stop offset="0.5" stop-color="#cca74d"/><stop offset="1" stop-color="#3a8b6c"/></linearGradient></defs>
+      <ellipse cx="110" cy="65" rx="22" ry="55" fill="url(#ns)" opacity="0.55"/>
+      <line x1="110" y1="10" x2="110" y2="120" stroke="#ddb670" stroke-width="0.6" stroke-dasharray="2 2"/>
+      <text x="118" y="18" font-size="9" fill="#ddb670" font-family="IBM Plex Mono">N</text>
+      <text x="118" y="118" font-size="9" fill="#ddb670" font-family="IBM Plex Mono">S</text>
+      <circle cx="110" cy="25" r="2.5" fill="#ddb670"/><circle cx="110" cy="55" r="2.5" fill="#ddb670"/><circle cx="110" cy="85" r="2.5" fill="#ddb670"/><circle cx="110" cy="110" r="2.5" fill="#ddb670"/>
+    </svg>
+    <p>${a2.body}</p>
+    <p style="margin-top:10px;"><strong style="color:var(--gold);">${t('axes.bias')}:</strong> ${a2.bias}</p>
+  `;
+  grid.appendChild(c2);
+}
+
+function renderCollapse() {
+  const grid = $('#collapseGrid'); grid.innerHTML = '';
+  COLLAPSE.forEach(c => {
+    const d = c[lang];
+    const card = document.createElement('article');
+    card.className = 'collapse-card';
+    card.innerHTML = `
+      <div class="when">${d.when}</div>
+      <h3>${d.t}</h3>
+      <p>${d.body}</p>
+      <div class="lesson"><strong>${t('collapse.lesson')}:</strong> ${d.lesson}</div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function renderDecouple() {
+  const grid = $('#decoupleGrid'); grid.innerHTML = '';
+  DECOUPLE.forEach(d2 => {
+    const d = d2[lang];
+    const card = document.createElement('article');
+    card.className = 'decouple-card';
+    card.innerHTML = `
+      <div class="num">${d.num}</div>
+      <h3>${d.t}</h3>
+      <p>${d.body}</p>
+      <div class="caveat">${t('decouple.caveat')} · ${d.cav}</div>
+    `;
+    grid.appendChild(card);
+  });
+}
+
+function renderGuard() {
+  const r = $('#rejectList'); r.innerHTML = REJECT[lang].map(x => `<li>${x}</li>`).join('');
+  const a = $('#affirmList'); a.innerHTML = AFFIRM[lang].map(x => `<li>${x}</li>`).join('');
+  const sg = $('#schoolsGrid'); sg.innerHTML = '';
+  SCHOOLS.forEach(s => {
+    const d = s[lang];
+    const el = document.createElement('div');
+    el.className = 'school';
+    el.innerHTML = `<h4>${d.t}</h4><p>${d.b}</p>`;
+    sg.appendChild(el);
+  });
+}
+
+function renderModeler() {
+  const grid = $('#dimGrid'); grid.innerHTML = '';
+  DIMENSIONS.forEach(dim => {
+    const block = document.createElement('div');
+    block.className = 'dim';
+    const opts = dim.options.map(o => `<button type="button" class="dim-opt${modelerSel[dim.id] === o.id ? ' active' : ''}" data-dim="${dim.id}" data-val="${o.id}">${o[lang]}</button>`).join('');
+    block.innerHTML = `<h4>${dim[lang]}</h4><div class="dim-options">${opts}</div>`;
+    grid.appendChild(block);
+  });
+  grid.querySelectorAll('.dim-opt').forEach(b => {
+    b.addEventListener('click', () => {
+      const dim = b.dataset.dim, val = b.dataset.val;
+      modelerSel[dim] = val;
+      grid.querySelectorAll(`.dim-opt[data-dim="${dim}"]`).forEach(x => x.classList.remove('active'));
+      b.classList.add('active');
+    });
+  });
+}
+
+function runModeler() {
+  const out = $('#modelerOut');
+  const r = synthesize(modelerSel, lang);
+  if (!r) {
+    out.innerHTML = `<p style="color: var(--gold-soft); font-family: var(--serif); font-style: italic;">${t('md.empty')}</p>`;
+    out.classList.add('shown');
+    return;
+  }
+  out.innerHTML = `
+    <h4>${t('md.archeOut')}</h4>
+    <p class="arche-line">${r.arche}</p>
+    <h4 style="margin-top:18px;">${t('md.summaryOut')}</h4>
+    <p class="summary">${r.summary}</p>
+    <div class="echoes"><em>${t('md.echoesOut')}</em>${r.echoes.join(' · ')}</div>
+  `;
+  out.classList.add('shown');
+}
+
+function renderGloss() {
+  const grid = $('#glossGrid'); grid.innerHTML = '';
+  GLOSSARY.forEach(g => {
+    const d = g[lang];
+    const el = document.createElement('div');
+    el.className = 'gloss';
+    el.innerHTML = `<div class="term">${d.t}</div><p class="def">${d.d}</p>`;
+    grid.appendChild(el);
+  });
+}
+
+function renderFAQ() {
+  const list = $('#faqList'); list.innerHTML = '';
+  FAQS.forEach(f => {
+    const d = f[lang];
+    const det = document.createElement('details');
+    det.className = 'faq';
+    det.innerHTML = `<summary>${d.q}</summary><div class="ans">${d.a}</div>`;
+    list.appendChild(det);
+  });
+}
+
+/* Background slow-rotating climate-bands canvas */
+function startGlobeBg() {
+  const c = document.getElementById('globe-bg');
+  const ctx = c.getContext('2d');
+  let w, h, t = 0;
+  const resize = () => {
+    w = c.width = innerWidth * devicePixelRatio;
+    h = c.height = innerHeight * devicePixelRatio;
+    c.style.width = innerWidth + 'px';
+    c.style.height = innerHeight + 'px';
+  };
+  const colors = ['#6ea0c4', '#4ea284', '#ddb670', '#c95040', '#ddb670', '#4ea284', '#6ea0c4'];
+  const draw = () => {
+    ctx.clearRect(0, 0, w, h);
+    // Diagonal bands sweeping slowly
+    for (let i = 0; i < 7; i++) {
+      const y = (i / 6) * h + Math.sin(t / 200 + i) * 20 * devicePixelRatio;
+      const grad = ctx.createLinearGradient(0, y - 30, 0, y + 30);
+      grad.addColorStop(0, 'transparent');
+      grad.addColorStop(0.5, colors[i] + '22');
+      grad.addColorStop(1, 'transparent');
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, y - 30, w, 60);
+    }
+    t++;
+    requestAnimationFrame(draw);
+  };
+  resize(); requestAnimationFrame(draw);
+  addEventListener('resize', resize);
+}
+
+/* Scroll progress */
+function bindScroll() {
+  const bar = $('#progress');
+  const upd = () => {
+    const h = document.documentElement;
+    const pct = h.scrollTop / (h.scrollHeight - h.clientHeight) * 100;
+    bar.style.width = pct + '%';
+  };
+  addEventListener('scroll', upd, { passive: true });
+  upd();
+}
+
+/* Events */
+function bindEvents() {
+  $$('.lang-switch button').forEach(b => {
+    b.addEventListener('click', () => {
+      const nl = b.dataset.lang;
+      if (nl === lang) return;
+      lang = nl;
+      $$('.lang-switch button').forEach(x => {
+        const a = x.dataset.lang === lang;
+        x.classList.toggle('active', a);
+        x.setAttribute('aria-pressed', a ? 'true' : 'false');
+      });
+      renderAll();
+    });
+  });
+  $$('.theme-switch button').forEach(b => {
+    b.addEventListener('click', () => {
+      theme = b.dataset.theme;
+      document.body.classList.toggle('light', theme === 'light');
+      $$('.theme-switch button').forEach(x => x.classList.toggle('active', x.dataset.theme === theme));
+    });
+  });
+  $('#runModel').addEventListener('click', runModeler);
+  $('#resetModel').addEventListener('click', () => {
+    Object.keys(modelerSel).forEach(k => delete modelerSel[k]);
+    renderModeler();
+    $('#modelerOut').classList.remove('shown');
+    $('#modelerOut').innerHTML = '';
+  });
+  // Modal close (reserved)
+  $('#modalClose').addEventListener('click', () => $('#modal').classList.remove('open'));
+  $('#modal').addEventListener('click', e => { if (e.target.id === 'modal') $('#modal').classList.remove('open'); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') $('#modal').classList.remove('open'); });
+}
+
+function renderAll() {
+  renderStaticI18n();
+  renderZones();
+  renderPressure();
+  renderDisease();
+  renderCrops();
+  renderGeo();
+  renderArche();
+  renderAxes();
+  renderCollapse();
+  renderDecouple();
+  renderGuard();
+  renderModeler();
+  renderGloss();
+  renderFAQ();
+}
+
+addEventListener('DOMContentLoaded', () => {
+  renderAll();
+  bindEvents();
+  bindScroll();
+  startGlobeBg();
+});
+</script>
+</body>
+</html>
